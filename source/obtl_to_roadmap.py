@@ -28,8 +28,20 @@ def ptext(p):
     return clean(''.join(t.text or '' for t in p.iter(qn('w:t'))))
 
 
+def plines(p):
+    """paragraph -> its lines; a manual line break (Shift+Enter) inside a paragraph
+    separates items just like a new paragraph does"""
+    buf = ''
+    for el in p.iter():
+        if el.tag == qn('w:t'):
+            buf += el.text or ''
+        elif el.tag in (qn('w:br'), qn('w:cr')):
+            buf += '\n'
+    return [x for x in (clean(s) for s in buf.split('\n')) if x]
+
+
 def cell_lines(tc):
-    return [x for x in (ptext(p) for p in W(tc, 'w:p')) if x]
+    return [x for p in W(tc, 'w:p') for x in plines(p)]
 
 
 def cell_text(tc):
@@ -84,7 +96,12 @@ def exam_id(name):
 
 
 def nice(label):
+    label = label.strip(' -–—')
     return label.title() if label.isupper() else label
+
+
+INFO_LABELS = ('Basic Readings', 'Extended Readings', 'Course Assessment', 'Course Policies',
+               'Committee Members', 'Consultation Schedule')
 
 
 def parse(path):
@@ -104,7 +121,17 @@ def parse(path):
             txt = ' '.join(cell_text(tc) for tr in t.rows[:3] for tc in tr._tr.tc_lst)
             if 'F2F' in txt or 'EXAMINATION' in txt.upper():
                 weekly_tables.append(t)
-    if not (header and weekly_tables and info):
+    # readings / policies rows: normally their own table, but some OBTLs append them
+    # to the end of the weekly table (or split them over two tables)
+    info_rows = []
+    for t in d.tables:
+        if t is header or t is footer:
+            continue
+        for tr in t.rows:
+            tcs = tr._tr.tc_lst
+            if len(tcs) == 2 and cell_text(tcs[0]) in INFO_LABELS:
+                info_rows.append(tr)
+    if not (header and weekly_tables and info_rows):
         raise SystemExit('%s: does not look like the OBTL template' % path)
 
     # ---------- course header
@@ -160,12 +187,30 @@ def parse(path):
                 items.append(item)
                 i += 2
                 continue
+            if len(tcs) == 7 and texts[0] and week_range(texts[0])[0] is not None and texts[3].lower() != 'f2f':
+                # single-row week: the F2F / Asynchronous / Synchronous labels appear only
+                # in the first week's row, later weeks put the activities on the same row
+                label = texts[0]
+                s, e = week_range(label)
+                item = dict(
+                    type='week', id='w' + label.replace('–', '-').replace(' ', ''),
+                    label=label, start=s, end=e,
+                    ilo=cell_text(tcs[1]),
+                    topics=cell_lines(tcs[2]),
+                    tla=dict(f2f=cell_lines(tcs[3]), async_=cell_lines(tcs[4]), sync=cell_lines(tcs[5])),
+                    at=[dict(text=x, mco=(int(m.group(1)) if (m := re.match(r'MCO\s*(\d)', x)) else None))
+                        for x in cell_lines(tcs[6])])
+                if not item['topics']:
+                    warnings.append('week %s has no topics' % label)
+                items.append(item)
+                i += 1
+                continue
             i += 1  # header row or spacer
 
     # ---------- readings, policies
     readings = {'basic': [], 'extended': []}
     grading = dict(components=[], breakdown=[])
-    for tr in info.rows:
+    for tr in info_rows:
         tcs = tr._tr.tc_lst
         label = cell_text(tcs[0])
         if label in ('Basic Readings', 'Extended Readings'):

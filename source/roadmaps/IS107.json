@@ -1,0 +1,514 @@
+{
+ "slug": "IS107",
+ "code": "IS 107",
+ "title": "IS STRATEGY, MANAGEMENT AND ACQUISITION",
+ "units": "3",
+ "prereq": "",
+ "term": "2026-2027, First Semester",
+ "preparedBy": "MR. RANDY B. FAMILARA",
+ "description": "This course provides students with a comprehensive understanding of the strategic role of Information Systems (IS) in achieving organizational goals and competitive advantage. It covers the planning, acquisition, implementation, governance, and management of IS resources and services, including hardware, software, cloud solutions, and outsourced services. Students will examine various sourcing strategies, evaluate technology investments, conduct feasibility and cost-benefit analyses, and explore IT governance frameworks, risk management, and vendor management practices. Emphasis is placed on aligning information systems with business strategies, supporting informed decision-making, and ensuring that technology investments deliver value to the organization while addressing operational, financial, legal, and ethical considerations. Through case studies and practical activities, students will develop the analytical and managerial competencies necessary to make strategic IS acquisition and management decisions in modern enterprises.",
+ "pilo": [
+  "Analyze a problem, identify and define the computing requirements with respect to organizational factors appropriate to its solution and plan strategies for their solution.",
+  "Evaluate information systems in terms of general quality attributes and possible trade-offs presented within the given requirement.",
+  "Design, implement, and evaluate information systems, processes, components, or programs and source cost-benefit efficient alternatives to meet desired needs, goals, and constraints.",
+  "Use knowledge and understanding of enterprises in modeling and design of information systems.",
+  "Deploy and use effectively the skills, tools, and techniques necessary for information systems practice."
+ ],
+ "cilo": [
+  "Examine existing and emerging information technologies, the functions of IS, and how they impact organizational operations.",
+  "Analyze how strategic decisions are made concerning acquiring IS resources and capabilities, including evaluating different sourcing options.",
+  "Apply appropriate information systems strategy, acquisition, governance, and management principles in developing solutions and recommendations that align with business objectives and industry best practices."
+ ],
+ "items": [
+  {
+   "type": "week",
+   "id": "w1",
+   "label": "1",
+   "start": 1,
+   "end": 1,
+   "ilo": "Justify if the activities of the school are aligned to the VMGOs of the school",
+   "topics": [
+    "Vision, Mission, Goals, and Objectives of the City College of Calapan"
+   ],
+   "tla": {
+    "f2f": [
+     "Lectures with slides and visuals"
+    ],
+    "sync": [
+     "Lectures with slides and visuals. (via G-Meet)"
+    ],
+    "async": [
+     "Lectures/PowerPoint Presentation"
+    ]
+   },
+   "at": [
+    {
+     "text": "Individual Assessment: Identifying ones VMGO",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w2",
+   "label": "2",
+   "start": 2,
+   "end": 2,
+   "ilo": "Explain the strategic role of Information Systems in achieving organizational goals.",
+   "topics": [
+    "Introduction to IS Strategy",
+    "Strategic Role of Information Systems",
+    "Business and IT Alignment"
+   ],
+   "tla": {
+    "f2f": [
+     "Lecture with slides and case discussion"
+    ],
+    "sync": [
+     "Interactive Discussion (via G-Meet)Open Forum"
+    ],
+    "async": [
+     "Reading Materials (G-Classroom)Recorded Lecture (G-Classroom)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Quiz 1: Fundamentals of IS Strategy",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w3",
+   "label": "3",
+   "start": 3,
+   "end": 3,
+   "ilo": "Analyze the relationship between business strategy and information systems strategy.",
+   "topics": [
+    "Strategic Planning Process",
+    "Competitive Advantage through IS",
+    "Strategic Information Systems"
+   ],
+   "tla": {
+    "f2f": [
+     "Lecture and case analysis"
+    ],
+    "sync": [
+     "Case Analysis Session (via G-Meet)"
+    ],
+    "async": [
+     "Strategy Reading ActivityVideo Lecture"
+    ]
+   },
+   "at": [
+    {
+     "text": "Case Analysis 1: Business-IT Alignment",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w4",
+   "label": "4",
+   "start": 4,
+   "end": 4,
+   "ilo": "Evaluate existing and emerging technologies that support organizational operations.",
+   "topics": [
+    "Digital Transformation",
+    "Cloud Computing",
+    "Artificial Intelligence",
+    "Internet of Things"
+   ],
+   "tla": {
+    "f2f": [
+     "Lecture with technology demonstrations"
+    ],
+    "sync": [
+     "Technology Discussion (via G-Meet)"
+    ],
+    "async": [
+     "Technology Research Activity"
+    ]
+   },
+   "at": []
+  },
+  {
+   "type": "week",
+   "id": "w5-6",
+   "label": "5-6",
+   "start": 5,
+   "end": 6,
+   "ilo": "Evaluate various Information Systems acquisition approaches and sourcing strategies by analyzing their advantages, limitations, and suitability based on organizational needs and requirements.",
+   "topics": [
+    "In-house Development",
+    "Outsourcing",
+    "Offshoring",
+    "Cloud-based Services",
+    "Build vs. Buy Decision",
+    "Strategic Partnerships",
+    "Vendor Selection"
+   ],
+   "tla": {
+    "f2f": [
+     "Lecture and scenario analysis"
+    ],
+    "sync": [
+     "Group Consultation"
+    ],
+    "async": [
+     "Reading Assignment"
+    ]
+   },
+   "at": [
+    {
+     "text": "Activity 1: Sourcing Strategy Comparison",
+     "mco": null
+    },
+    {
+     "text": "Case Study: Build vs. Buy Analysis",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "exam",
+   "id": "prelim",
+   "name": "Preliminary Examination",
+   "mode": "Pen-and-Paper Examination (Objective and Subjective Type)"
+  },
+  {
+   "type": "week",
+   "id": "w7-8",
+   "label": "7-8",
+   "start": 7,
+   "end": 8,
+   "ilo": "Explain the Information Systems acquisition life cycle and evaluate the feasibility of IS acquisition projects using technical, operational, economic, and schedule considerations.",
+   "topics": [
+    "Systems Acquisition Process",
+    "Requirements Analysis",
+    "Procurement Planning",
+    "Technical Feasibility",
+    "Economic Feasibility",
+    "Operational Feasibility",
+    "Schedule Feasibility"
+   ],
+   "tla": {
+    "f2f": [
+     "Lecture and guided discussion"
+    ],
+    "sync": [
+     "Consultation Session",
+     "Workshop (via G-Meet)"
+    ],
+    "async": [
+     "Reading Materials",
+     "Feasibility Analysis"
+    ]
+   },
+   "at": [
+    {
+     "text": "Quiz 2: IS Acquisition Process",
+     "mco": null
+    },
+    {
+     "text": "Laboratory Exercise 1: Feasibility Study",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w9",
+   "label": "9",
+   "start": 9,
+   "end": 9,
+   "ilo": "Apply cost-benefit analysis techniques in evaluating IS investments.",
+   "topics": [
+    "Cost-Benefit Analysis",
+    "ROI",
+    "Financial Evaluation"
+   ],
+   "tla": {
+    "f2f": [
+     "Hands-on computation workshop"
+    ],
+    "sync": [
+     "Review Session"
+    ],
+    "async": [
+     "Practice Exercises"
+    ]
+   },
+   "at": [
+    {
+     "text": "Spreadsheet Exercise: Cost-Benefit Analysis",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w10",
+   "label": "10",
+   "start": 10,
+   "end": 10,
+   "ilo": "Explain IT governance frameworks and their role in organizational management.",
+   "topics": [
+    "IT Governance",
+    "Strategic Governance"
+   ],
+   "tla": {
+    "f2f": [
+     "Lecture with examples"
+    ],
+    "sync": [
+     "Open Forum"
+    ],
+    "async": [
+     "Reading Assignment"
+    ]
+   },
+   "at": [
+    {
+     "text": "Reflection Paper: IT Governance",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w11-12",
+   "label": "11-12",
+   "start": 11,
+   "end": 12,
+   "ilo": "Analyze risks in Information Systems acquisition and management and apply effective project management strategies to support successful IS implementation.",
+   "topics": [
+    "Risk Management",
+    "Cybersecurity Risks",
+    "Business Continuity",
+    "Project Management Fundamentals",
+    "Project Scope",
+    "Schedule Management"
+   ],
+   "tla": {
+    "f2f": [
+     "Lecture and risk assessment workshop"
+    ],
+    "sync": [
+     "Risk Assessment Discussion",
+     "Project Consultation"
+    ],
+    "async": [
+     "Recorded Lecture",
+     "Project Planning Activity"
+    ]
+   },
+   "at": [
+    {
+     "text": "Laboratory Exercise 2: Risk Assessment",
+     "mco": null
+    },
+    {
+     "text": "Mini Project 1: IS Project Plan",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "exam",
+   "id": "midterm",
+   "name": "Midterm Examination",
+   "mode": "Output-Based and Pen-and-Paper Examination (Objective and Subjective Type)"
+  },
+  {
+   "type": "week",
+   "id": "w13-14",
+   "label": "13-14",
+   "start": 13,
+   "end": 14,
+   "ilo": "Analyze vendor management, service-level agreements (SLAs), and the ethical, legal, and regulatory issues in Information Systems acquisition and management.",
+   "topics": [
+    "Vendor Selection",
+    "Contract Management",
+    "Service-Level Agreements (SLAs)",
+    "Data Privacy",
+    "Intellectual Property",
+    "Compliance",
+    "Professional Ethics"
+   ],
+   "tla": {
+    "f2f": [
+     "Lecture with case discussion"
+    ],
+    "sync": [
+     "Consultation Session",
+     "Ethics Forum"
+    ],
+    "async": [
+     "Vendor Evaluation Activity"
+    ]
+   },
+   "at": [
+    {
+     "text": "Case Analysis 2: Vendor Selection",
+     "mco": null
+    },
+    {
+     "text": "Position Paper: Ethical Issues in IS",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w15-16",
+   "label": "15-16",
+   "start": 15,
+   "end": 16,
+   "ilo": "Apply change management principles and assess organizational performance using appropriate Information Systems metrics and performance indicators.",
+   "topics": [
+    "Organizational Change Management",
+    "User Training",
+    "Stakeholder Engagement",
+    "KPIs",
+    "Balanced Scorecard",
+    "Performance Measurement"
+   ],
+   "tla": {
+    "f2f": [
+     "Interactive lecture"
+    ],
+    "sync": [
+     "Workshop"
+    ],
+    "async": [
+     "Video Lecture"
+    ]
+   },
+   "at": [
+    {
+     "text": "Group Activity: Change Management Plan",
+     "mco": null
+    },
+    {
+     "text": "Laboratory Exercise 3: KPI Analysis",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w17-18",
+   "label": "17-18",
+   "start": 17,
+   "end": 18,
+   "ilo": "Develop, present, and defend a strategic Information Systems acquisition and management proposal based on organizational requirements and sound analytical recommendations.",
+   "topics": [
+    "Strategic Planning Framework",
+    "Proposal Writing",
+    "Decision Support",
+    "Project Presentation",
+    "Strategic Recommendations",
+    "Course Integration"
+   ],
+   "tla": {
+    "f2f": [
+     "Supervised project development",
+     "Project Presentation and Defense"
+    ],
+    "sync": [
+     "Project Consultation",
+     "Oral Presentation and Feedback"
+    ],
+    "async": [
+     "Final Documentation Submission"
+    ]
+   },
+   "at": [
+    {
+     "text": "Final Project Defense and Documentation",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "exam",
+   "id": "final",
+   "name": "Final Examination",
+   "mode": "Output-Based: Strategic IS Acquisition and Management Project Presentation and Defense"
+  }
+ ],
+ "grading": {
+  "components": [
+   {
+    "key": "standing",
+    "label": "Class Standing",
+    "pct": 40
+   },
+   {
+    "key": "prelim",
+    "label": "Preliminary Examination",
+    "pct": 20
+   },
+   {
+    "key": "midterm",
+    "label": "Midterm Examination",
+    "pct": 20
+   },
+   {
+    "key": "final",
+    "label": "Final Examination",
+    "pct": 20
+   }
+  ],
+  "breakdown": [
+   {
+    "label": "Input",
+    "detail": "Attendance, Quizzes, and Assignments",
+    "pct": 30
+   },
+   {
+    "label": "Process",
+    "detail": "Recitation and Class Participation, and Group Activities",
+    "pct": 30
+   },
+   {
+    "label": "Outcomes",
+    "detail": "Case Studies, Laboratory Activities, Strategic Analyses, and Project Outputs",
+    "pct": 40
+   }
+  ]
+ },
+ "readings": {
+  "basic": [
+   {
+    "heading": "Books",
+    "items": [
+     "Pearlson, K. E., Saunders, C. S., &amp; Galletta, D. F. (2024). Managing and using information systems: A strategic approach (8th ed.). Wiley.",
+     "Laudon, K. C., &amp; Laudon, J. P. (2022). Management information systems: Managing the digital firm (17th ed.). Pearson.",
+     "Reynolds, G. W. (2022). <i>Information technology for managers</i> (4th ed.). Cengage Learning.",
+     "Gallaugher, J. M. (2021). <i>Information systems: A manager's guide to harnessing technology</i> (Version 9.0). FlatWorld.",
+     "Stair, R., &amp; Reynolds, G. (2021). <i>Principles of information systems</i> (14th ed.). Cengage Learning."
+    ]
+   }
+  ],
+  "extended": [
+   {
+    "heading": "",
+    "items": [
+     "Ward, J., &amp; Peppard, J. (2022). <i>The strategic management of information systems: Building a digital strategy</i> (5th ed.). Wiley.",
+     "Axelos. (2023). <i>ITIL® 4 foundation: IT service management framework</i>. TSO (The Stationery Office).",
+     "Project Management Institute. (2021). <i>A guide to the project management body of knowledge (PMBOK® guide)</i> (7th ed.). Project Management Institute.",
+     "ISACA. (2021). <i>COBIT® 2019 framework: Governance and management objectives</i>. ISACA.",
+     "Turban, E., Pollard, C., &amp; Wood, G. (2021). <i>Information technology for management: Driving digital transformation to increase local and global performance, growth and sustainability</i> (12th ed.). Wiley."
+    ]
+   }
+  ]
+ },
+ "source": {
+  "file": "OBTL-IS107-2627-1st-sem.docx",
+  "extracted": "2026-12-14"
+ }
+}

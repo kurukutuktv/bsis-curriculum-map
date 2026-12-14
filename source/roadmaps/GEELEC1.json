@@ -1,0 +1,529 @@
+{
+ "slug": "GEELEC1",
+ "code": "GE Elec 1",
+ "title": "Living in the IT Era",
+ "units": "3 Units",
+ "prereq": "None",
+ "term": "2nd Semester, A.Y. 2026-2027",
+ "preparedBy": "MR. JOHN DENIELLE D. IGNACIO",
+ "description": "This course describes the science, culture and ethics of Information technology, in various uses and applications as well as its influence on culture and society. It is also designed to strike a balance between conceptual instruction and socially-and culturally oriented discussion of the concept of IT and the major IT trends along with the issues and challenges these developments bring. Furthermore, this course introduces the students to more advanced applications that can be used for research, communication, and electronic presentations. Creating HTML would make the students create their own Web site. Internet Research aims to prepare the students to use the Internet effectively and efficiently as a library for research work. MS PowerPoint will allow the students to create electronic visual aids for more effective presentations.",
+ "pilo": [
+  "Articulate and discuss the latest development in the specific field of practice.",
+  "Effectively communicate orally and in writing using both English and Filipino/",
+  "Work effectively and independently in multi-disciplinary and multi-cultural teams.",
+  "Act in recognition of professional, social, and ethical responsibility."
+ ],
+ "cilo": [
+  "Establish an In-depth Knowledge on ICT",
+  "Reflect on the Concept of ICT and its impact on Society in the 21st Century.",
+  "Distinguish different information and Technology resources.",
+  "Analyze the concept of information privacy and assess how it affects daily online activities."
+ ],
+ "items": [
+  {
+   "type": "week",
+   "id": "w1",
+   "label": "1",
+   "start": 1,
+   "end": 1,
+   "ilo": "State the Philosophy, Vision, and Mission Statements of CCC",
+   "topics": [
+    "Philosophy, Vision, and Mission of the City College of Calapan (CCC)"
+   ],
+   "tla": {
+    "f2f": [
+     "Small group discussion"
+    ],
+    "sync": [
+     "Recitation and Individual sharing"
+    ],
+    "async": [
+     "Research and explain the Philosophy, Vision, and Mission Statements of the CCC"
+    ]
+   },
+   "at": [
+    {
+     "text": "Recitation of the Philosophy, Vision, and Mission Statements of the CCC.",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w2",
+   "label": "2",
+   "start": 2,
+   "end": 2,
+   "ilo": "Identify real-life applications of ICT in daily life, work, and education. Apply the basic understanding of fundamental ICT concepts by identifying the role of ICT tools in various settings.",
+   "topics": [
+    "Concepts of Information and Communication Technology"
+   ],
+   "tla": {
+    "f2f": [
+     "Interactive Lecture",
+     "Group Sharing"
+    ],
+    "sync": [
+     "Interactive Online discussion thru",
+     "G-Meet"
+    ],
+    "async": [
+     "Upload the presentation regarding the concept of ICT",
+     "(G-Classroom)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Short Quiz",
+     "mco": null
+    },
+    {
+     "text": "Application Mapping",
+     "mco": null
+    },
+    {
+     "text": "Students match or list ICT tools and their uses in home, workplace, and school settings.",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w3",
+   "label": "3",
+   "start": 3,
+   "end": 3,
+   "ilo": "Compare the Information Age and the Intelligent Age based on their defining features and key technologies using comparative tasks. Evaluate the impact of the digital era on communication, work, and daily life.",
+   "topics": [
+    "Introduction to the Digital Era",
+    "History of Computers",
+    "Information Age to Intelligent Age"
+   ],
+   "tla": {
+    "f2f": [
+     "Lecture-Discussion"
+    ],
+    "sync": [
+     "Interactive Online discussion thru",
+     "G-Meet"
+    ],
+    "async": [
+     "Research about the Important historical events of the evolution of the computers.",
+     "(G-Classroom)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Recitation",
+     "mco": null
+    },
+    {
+     "text": "Timeline Task",
+     "mco": null
+    },
+    {
+     "text": "Comparison Output",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w4",
+   "label": "4",
+   "start": 4,
+   "end": 4,
+   "ilo": "Identify the different uses of the internet in today’s world. Explore recent breakthrough technologies and disruptive innovations.",
+   "topics": [
+    "Old Media in the New World",
+    "The Web - Uniform Resource Locator (URL) (e.g., www, https, .com, .org, .ph)",
+    "Productivity and Cloud Tools"
+   ],
+   "tla": {
+    "f2f": [
+     "Lecture-Discussion",
+     "Group Sharing"
+    ],
+    "sync": [
+     "Interactive Online discussion thru",
+     "G-Meet"
+    ],
+    "async": [
+     "Group discussion / video presentation",
+     "(G-Classroom)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Web Literacy Quiz",
+     "mco": null
+    },
+    {
+     "text": "Tech Spotlight Activity",
+     "mco": null
+    },
+    {
+     "text": "Students choose one recent breakthrough technology and write a short explanation of its purpose and impact.",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w5",
+   "label": "5",
+   "start": 5,
+   "end": 5,
+   "ilo": "Explain the concept of netiquette and its importance in online communication. Apply the ability to fact-check information found on the internet through role play.",
+   "topics": [
+    "The Internet",
+    "Netiquette",
+    "Fact Checking",
+    "Information Dissemination"
+   ],
+   "tla": {
+    "f2f": [
+     "Interactive Lecture",
+     "Group Discussion"
+    ],
+    "sync": [
+     "Interactive Online discussion thru",
+     "G-Meet"
+    ],
+    "async": [
+     "Documentary film showcasing significance of the responsible use of the internet, through vlog.",
+     "(G-Classroom)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Netiquette Scenario Tasks",
+     "mco": null
+    },
+    {
+     "text": "Fact-Checking Exercises",
+     "mco": null
+    },
+    {
+     "text": "Information Dissemination Mapping",
+     "mco": null
+    },
+    {
+     "text": "Students create a simple chart showing different ways information is shared online and give examples for each method",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w6",
+   "label": "6",
+   "start": 6,
+   "end": 6,
+   "ilo": "Analyze the different types of cybercrimes and their impact on individuals, organizations, and society. Apply knowledge of cybercrime laws to assess real-world scenarios and recommend responsible, lawful actions by conducting community-based research activities.",
+   "topics": [
+    "Cybercrimes and its Legal Bases"
+   ],
+   "tla": {
+    "f2f": [
+     "Lecture-Discussion",
+     "Group Sharing."
+    ],
+    "sync": [
+     "Interactive Online discussion thru",
+     "G-Meet"
+    ],
+    "async": [
+     "Digital Infographics – promoting the negligence of cybercrimes.",
+     "(G-Classroom)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Case Study Analysis",
+     "mco": null
+    },
+    {
+     "text": "Research & Presentation Task",
+     "mco": null
+    },
+    {
+     "text": "Scenario-Based Application",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "exam",
+   "id": "prelim",
+   "name": "PRELIMINARY EXAMINATION Pen and Paper Test: Objective & Subjective Type",
+   "mode": ""
+  },
+  {
+   "type": "week",
+   "id": "w7",
+   "label": "7",
+   "start": 7,
+   "end": 7,
+   "ilo": "Examine key issues of the digital age and core ICT concepts in context across industry Apply ICT knowledge to demonstrate its role in promoting social change through a performance-based task through classroom-based debate and analysis tasks.",
+   "topics": [
+    "Introduction to the Digital Age",
+    "Digital Technology and Social Change",
+    "IT in Business and Digital Transformation"
+   ],
+   "tla": {
+    "f2f": [
+     "Interactive Lecture",
+     "Photo Analysis"
+    ],
+    "sync": [
+     "Interactive Online discussion thru",
+     "G-Meet"
+    ],
+    "async": [
+     "Upload the presentation regarding Digital Age",
+     "(G-Classroom)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Critical Analysis Paper",
+     "mco": null
+    },
+    {
+     "text": "Students write a short paper analyzing how a specific emerging technology affects society and culture.",
+     "mco": null
+    },
+    {
+     "text": "Conceptual Discussion / Debate",
+     "mco": null
+    },
+    {
+     "text": "Performance / Project Task Students create a project, skit, digital presentation, or campaign demonstrating how ICT can be used to foster positive social change or address a societal problem.",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w8-9",
+   "label": "8-9",
+   "start": 8,
+   "end": 9,
+   "ilo": "Identify current and emerging trends in technology. Discuss the societal and cultural impact of technology through a performance or project-based task.",
+   "topics": [
+    "Internet of Things (IT)",
+    "IT Culture and the Society",
+    "Current trends and emerging technologies nowadays."
+   ],
+   "tla": {
+    "f2f": [
+     "Video Presentation",
+     "Lecture-Discussion",
+     "Group Sharing."
+    ],
+    "sync": [
+     "Interactive Online discussion thru",
+     "G-Meet"
+    ],
+    "async": [
+     "Upload the presentation regarding Internet of Things",
+     "(G-Classroom)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Quizzes",
+     "mco": null
+    },
+    {
+     "text": "Impact Analysis Discussion",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w10-12",
+   "label": "10-12",
+   "start": 10,
+   "end": 12,
+   "ilo": "Explain the basic concepts and importance of graphic design, including colors, typography, and images. Create a design that applies the fundamental principles of graphic design.",
+   "topics": [
+    "Graphic Design Fundamentals",
+    ":",
+    "Branding and Identity",
+    "Layout and Composition",
+    "Typography",
+    "Color",
+    "Image"
+   ],
+   "tla": {
+    "f2f": [
+     "Recitation and Individual sharing",
+     "Video Presentation."
+    ],
+    "sync": [
+     "Interactive Online discussion thru",
+     "G-Meet"
+    ],
+    "async": [
+     "Upload the presentation regarding the Graphic Design Fundamentals",
+     "(G-Classroom)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Concept Quiz / Short Exercise",
+     "mco": null
+    },
+    {
+     "text": "Design Project",
+     "mco": null
+    },
+    {
+     "text": "Students produce a poster, social media graphic, or infographic that demonstrates the proper use of colors, typography, and images, applying graphic design fundamentals.",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "exam",
+   "id": "midterm",
+   "name": "MIDTERM EXAMINATION Pen and Paper Test: Objective & Subjective Type",
+   "mode": ""
+  },
+  {
+   "type": "week",
+   "id": "w13-15",
+   "label": "13-15",
+   "start": 13,
+   "end": 15,
+   "ilo": "Determine key photography concepts used in capturing and editing images. Describe the post-processing workflow and its role in creating high-quality images.",
+   "topics": [
+    "Photo Imaging and Post Processing",
+    "Photography",
+    "Basic Photo Editing",
+    "Workflow of Post Processing"
+   ],
+   "tla": {
+    "f2f": [
+     "Interactive Lecture",
+     "Group Sharing"
+    ],
+    "sync": [
+     "Interactive Online discussion thru",
+     "G-Meet"
+    ],
+    "async": [
+     "Upload presentations and lecture about the Photo Imaging and Post processing"
+    ]
+   },
+   "at": [
+    {
+     "text": "Basic Photography Workshop",
+     "mco": null
+    },
+    {
+     "text": "Photographic Output",
+     "mco": null
+    },
+    {
+     "text": "Photo Exhibit/Gallery",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w16-18",
+   "label": "16-18",
+   "start": 16,
+   "end": 18,
+   "ilo": "Identify the role of infographics in communicating information in daily life. Create the impact of infographic design in promoting social change by producing materials to various platforms.",
+   "topics": [
+    "The Importance of Infographics",
+    "Infographics’ different Guidelines and best Practices",
+    "Infographic Design for Social Change"
+   ],
+   "tla": {
+    "f2f": [
+     "Group Activity",
+     "Lecture-Discussion"
+    ],
+    "sync": [
+     "Interactive Online discussion thru",
+     "G-Meet"
+    ],
+    "async": [
+     "Upload presentations and lecture about the Importance of Infographics"
+    ]
+   },
+   "at": [
+    {
+     "text": "Infographic for Social Change",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "exam",
+   "id": "final",
+   "name": "Final Examination",
+   "mode": "Performance-based Exam: Research-Based Digital Product for Social Change Students will conduct simplified research on a current social issue and then create a digital product that raises awareness, proposes solutions, or provides useful information to benefit the community. The goal is to combine academic research + digital creativity to produce something meaningful and socially relevant."
+  }
+ ],
+ "grading": {
+  "components": [
+   {
+    "key": "standing",
+    "label": "Class Standing",
+    "pct": 40
+   },
+   {
+    "key": "prelim",
+    "label": "Preliminary Examination",
+    "pct": 20
+   },
+   {
+    "key": "midterm",
+    "label": "Midterm Examination",
+    "pct": 20
+   },
+   {
+    "key": "final",
+    "label": "Final Examination",
+    "pct": 20
+   }
+  ],
+  "breakdown": []
+ },
+ "readings": {
+  "basic": [
+   {
+    "heading": "",
+    "items": [
+     "Velasco, L. U., Aguilar, A. V., Gandeza, B. B., Jr., Chua, M. G., &amp; Calma, L. M. (2026). <i>Living in the information technology era</i> (1st ed.). C&amp;E Publishing, Inc.",
+     "Abante, M. V., Junio, D. O. M., Delfin, C. R., Robas, C. C., Abueg, M. J., Andres, R. D., Atal, C. P., Balontong, A. J., Lacorte, A. M., Lleve, S. M., Malang, B. P., Malicdem, A. R., Mercado, C. A., Rebong, C. B., Tadeo, R. L., Tano, I. M., &amp; Vigonte, F. G. (2023). <i>Living in the information technology era</i>. Unlimited Books Library Services&amp;Publishing Inc.",
+     "Abante, M., et.al. (2023) Living in the Information Technology Era. Unlimited Books. Library Services &amp; Publishing Inc.",
+     "Caoili-Tayuan, R. R., &amp; Eleazar, M. V. (2019). <i>Living in the information technology era</i>. C &amp; E Publishing, Inc.",
+     "Revano, T. (2019). <i>Living in the Information Technology Era.</i> Mindshapers Co., Inc."
+    ]
+   }
+  ],
+  "extended": [
+   {
+    "heading": "https://www.scribd.com/document/483244096/NEW-GEED-20133-LIVING-IN-THE-IT-ERA-MODULE-pdf",
+    "items": []
+   },
+   {
+    "heading": "https://www.studocu.com/ph/document/st-marys-college/business-administration/module-1-2-week-1-2-it-era-in-bsba-program/66415136",
+    "items": []
+   }
+  ]
+ },
+ "source": {
+  "file": "OBTL-GE-Elec-1-Living-in-the-IT-Era.docx",
+  "extracted": "2026-12-14"
+ }
+}

@@ -1,0 +1,639 @@
+{
+ "slug": "ICT102",
+ "code": "ICT102",
+ "title": "WEB TECHNOLOGIES IN LIBRARIES & INFORMATION CENTERS",
+ "units": "3",
+ "prereq": "None",
+ "term": "2026-2027, Second Semester",
+ "preparedBy": "MS. JAMELYN MANONGSONG",
+ "description": "This course covers the definition, concept, and scope of web technologies, along with an introduction to various emerging technologies in the fields of Library and Information Science (LIS) and other domains. The course also explores open source software (OSS), as well as social media and emerging technologies like wikis, blogs, social networking, and social bookmarking. Additionally, it addresses the issues and challenges associated with these evolving technologies. This course also introduces how to create simple web pages programming concepts using the HTML and JavaScript.",
+ "pilo": [
+  "1. Understand library's automation systems and the use of computer hardware, software and peripherals including online collaboration tools (the internet,",
+  "the worldwide web, and social networking sites)",
+  "2. Develop information technology solutions. (e.g. library system, website, email system, etc.)"
+ ],
+ "cilo": [
+  "Understand library's automation systems and the use of computer hardware, software and peripherals including online collaboration tools (the internet,",
+  "the worldwide web, and social networking sites)",
+  "2. Analyze and assess the impact of key emerging web technologies and their applications in Library and Information Science.",
+  "3. Write and structure web pages using HTML (Hypertext Markup Language), including the use of tags for headings, paragraphs, links, images, lists,",
+  "and forms.",
+  "4. Integrate images, audio, video, and other media into web pages, ensuring proper formats, accessibility, and responsiveness.",
+  "5. Design, implement, test, and debug a JavaScript program based on a specified set of requirements that incorporates the following programming",
+  "components: Data Types, Basic Computation, Input/Output, Conditional Structures and Looping Structures."
+ ],
+ "items": [
+  {
+   "type": "week",
+   "id": "w1",
+   "label": "1",
+   "start": 1,
+   "end": 1,
+   "ilo": "Justify if the activities of the school are aligned to the VMGOs of the school",
+   "topics": [
+    "Vision, Mission, Goals, and Objectives of the City College of Calapan."
+   ],
+   "tla": {
+    "f2f": [
+     "Lectures with slides and visuals"
+    ],
+    "sync": [
+     "Lectures with slides and visuals. (via G-Meet)"
+    ],
+    "async": [
+     "Lectures/PowerPoint Presentation"
+    ]
+   },
+   "at": [
+    {
+     "text": "Individual Assessment: Identifying ones VMGO",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w2",
+   "label": "2",
+   "start": 2,
+   "end": 2,
+   "ilo": "Explain how the internet works and, the advantages and disadvantages of using internet technologies for tasks such as information retrieval, digital archiving, and resource sharing.",
+   "topics": [
+    "Internet and Worldwide Web"
+   ],
+   "tla": {
+    "f2f": [
+     "Interactive discussion",
+     "Demonstration"
+    ],
+    "sync": [
+     "Online discussion and",
+     "presentation",
+     "(via G-Meet)"
+    ],
+    "async": [
+     "Self-pace Learning",
+     "Provide reading",
+     "materials",
+     "(G-Classroom)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Quiz",
+     "mco": null
+    },
+    {
+     "text": "Recitation",
+     "mco": null
+    },
+    {
+     "text": "Essay",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w3",
+   "label": "3",
+   "start": 3,
+   "end": 3,
+   "ilo": "Compare and contrast the core characteristics of different web generations, and cultural shifts between Web 1.0, Web 2.0, and Web 3.0.",
+   "topics": [
+    "Evolution and Development of",
+    "Web Technologies",
+    "Web 1.0, Web 2.0 and Web 3.0"
+   ],
+   "tla": {
+    "f2f": [
+     "Interactive discussion",
+     "Demonstration"
+    ],
+    "sync": [
+     "Online discussion and",
+     "presentation",
+     "(via G-Meet)"
+    ],
+    "async": [
+     "Self-pace Learning",
+     "Provide reading",
+     "materials",
+     "(G-Classroom)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Web Tech Comparative Matrix",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w4",
+   "label": "4",
+   "start": 4,
+   "end": 4,
+   "ilo": "Assess the relevance and impact of web technologies on library operations, including how these technologies enhance user access to information, improve resource management, and facilitate remote services.",
+   "topics": [
+    "Web Technologies in Libraries and Information Centers"
+   ],
+   "tla": {
+    "f2f": [
+     "Interactive discussion",
+     "Demonstration"
+    ],
+    "sync": [
+     "Online discussion and",
+     "presentation",
+     "(via G-Meet)"
+    ],
+    "async": [
+     "Self-pace Learning",
+     "Provide reading",
+     "materials",
+     "(G-Classroom)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Case Study",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w5",
+   "label": "5",
+   "start": 5,
+   "end": 5,
+   "ilo": "Apply basic search engine optimization (SEO) techniques to improve webpage visibility, relevance, and search engine discoverability.",
+   "topics": [
+    "Search Engine Optimization (SEO)"
+   ],
+   "tla": {
+    "f2f": [
+     "Lecture and discussion on SEO concepts, purposes, and importance in improving website visibility and search engine discoverability."
+    ],
+    "sync": [
+     "Online discussion and",
+     "presentation",
+     "(via G-Meet)"
+    ],
+    "async": [
+     "Self-pace Learning",
+     "Provide reading",
+     "materials",
+     "(G-Classroom)"
+    ]
+   },
+   "at": [
+    {
+     "text": "SEO Strategy Challenge: Students will analyze a sample website and suggest ways to improve its visibility in search engines.",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w6",
+   "label": "6",
+   "start": 6,
+   "end": 6,
+   "ilo": "Create a simple web page using fundamental HTML elements, attributes, and tags, and incorporate navigation links to facilitate easy browsing and interactivity.",
+   "topics": [
+    "HTML Fundamentals"
+   ],
+   "tla": {
+    "f2f": [
+     "Lecture",
+     "Demonstration and",
+     "discussion",
+     "Hands-on Exercises"
+    ],
+    "sync": [
+     "Lecture",
+     "Demonstration and",
+     "discussion",
+     "Hands-on Exercises",
+     "(via Mobile Web App)"
+    ],
+    "async": [
+     "Lecture Notes (Google",
+     "Classroom)",
+     "Hands-on Exercises",
+     "(via Mobile Web App)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Web Page Programming",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "exam",
+   "id": "prelim",
+   "name": "Preliminary Examination",
+   "mode": "Pen & Paper: Objective & Subjective Type"
+  },
+  {
+   "type": "week",
+   "id": "w7",
+   "label": "7",
+   "start": 7,
+   "end": 7,
+   "ilo": "Implement hyperlinks in HTML to link text and embed graphics (images, icons, videos etc.) within a webpage using appropriate HTML tags and attributes.",
+   "topics": [
+    "HTML Links and Graphics"
+   ],
+   "tla": {
+    "f2f": [
+     "Lecture",
+     "Demonstration and",
+     "discussion",
+     "Hands-on Exercises"
+    ],
+    "sync": [
+     "Lecture",
+     "Demonstration and",
+     "discussion",
+     "Hands-on Exercises",
+     "(via Mobile Web App)"
+    ],
+    "async": [
+     "Lecture Notes (Google",
+     "Classroom)",
+     "Hands-on Exercises",
+     "(via Mobile Web App)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Hands-on Exercises",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w8",
+   "label": "8",
+   "start": 8,
+   "end": 8,
+   "ilo": "Create and structure tables in HTML using appropriate tags and format them for clear presentation of data.",
+   "topics": [
+    "HTML Tables and Forms"
+   ],
+   "tla": {
+    "f2f": [
+     "Lecture",
+     "Demonstration and",
+     "discussion",
+     "Hands-on Exercises"
+    ],
+    "sync": [
+     "Lecture",
+     "Demonstration and",
+     "discussion",
+     "Hands-on Exercises",
+     "(via Mobile Web App)"
+    ],
+    "async": [
+     "Lecture Notes (Google",
+     "Classroom)",
+     "Hands-on Exercises",
+     "(via Mobile Web App)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Laboratory Examination",
+     "mco": null
+    },
+    {
+     "text": "Pen and Paper Quiz",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w9",
+   "label": "9",
+   "start": 9,
+   "end": 9,
+   "ilo": "Apply, and manage sets of style characteristics in creating web page.",
+   "topics": [
+    "Cascading Style Sheets (CSS)"
+   ],
+   "tla": {
+    "f2f": [
+     "Laboratory Exercises",
+     "Demonstration"
+    ],
+    "sync": [
+     "Guided Laboratory",
+     "Exercises using notepad",
+     "(via G-Meet)"
+    ],
+    "async": [
+     "Self-pace Learning",
+     "Provide online CSS",
+     "w3shcool.com",
+     "(G-Classroom)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Laboratory Exercises",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w10",
+   "label": "10",
+   "start": 10,
+   "end": 10,
+   "ilo": "Develop a web page that allows users to input numeric values, perform basic arithmetic operations using JavaScript, and display the results.",
+   "topics": [
+    "JavaScript Basics"
+   ],
+   "tla": {
+    "f2f": [
+     "Demonstration",
+     "Guided Hands-on",
+     "Exercises"
+    ],
+    "sync": [
+     "Online discussion and",
+     "presentation",
+     "(via G-Meet)",
+     "Guided Hands-on",
+     "Exercises"
+    ],
+    "async": [
+     "Video Tutorials",
+     "(G-Classroom)",
+     "Guided Hands-on",
+     "Exercises"
+    ]
+   },
+   "at": [
+    {
+     "text": "Quiz",
+     "mco": null
+    },
+    {
+     "text": "Laboratory Examination",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w11",
+   "label": "11",
+   "start": 11,
+   "end": 11,
+   "ilo": "Develop a web page that allows users to perform conditional structure in JavaScript",
+   "topics": [
+    "JavaScript Control Structures: Conditional Statements"
+   ],
+   "tla": {
+    "f2f": [
+     "Lecture and Laboratory",
+     "Demonstration"
+    ],
+    "sync": [
+     "Online discussion and",
+     "demonstration",
+     "(via G-Meet)"
+    ],
+    "async": [
+     "Self-pace Learning",
+     "Provide reading",
+     "materials",
+     "(G-Classroom)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Laboratory exercises",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w12",
+   "label": "12",
+   "start": 12,
+   "end": 12,
+   "ilo": "Implement a web page that allows users to perform Looping structure in JavaScript",
+   "topics": [
+    "JavaScript Control Structures: Looping Statements"
+   ],
+   "tla": {
+    "f2f": [
+     "Lecture and Laboratory",
+     "Demonstration"
+    ],
+    "sync": [
+     "Online discussion and",
+     "demonstration",
+     "(via G-Meet)"
+    ],
+    "async": [
+     "Video Tutorials",
+     "(G-Classroom)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Quiz",
+     "mco": null
+    },
+    {
+     "text": "Laboratory Examination",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "exam",
+   "id": "midterm",
+   "name": "Midterm Examination",
+   "mode": "Pen & Paper: Objective Type, Performance-Based Test: Laboratory Examination"
+  },
+  {
+   "type": "week",
+   "id": "w13-14",
+   "label": "13-14",
+   "start": 13,
+   "end": 14,
+   "ilo": "Identify common web security threats, privacy concerns, copyright issues, and ethical responsibilities in using and managing web technologies in libraries and information centers.",
+   "topics": [
+    "Web Security, Privacy, Copyright, and Ethical Issues"
+   ],
+   "tla": {
+    "f2f": [
+     "Lecture"
+    ],
+    "sync": [
+     "Online discussion and",
+     "demonstration",
+     "(via G-Meet)"
+    ],
+    "async": [
+     "Video Tutorials",
+     "(G-Classroom)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Digital Responsibility Case Analysis: Students will analyze given scenarios involving web security, privacy, copyright, and ethical issues, then suggest appropriate solutions.",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w15-17",
+   "label": "15-17",
+   "start": 15,
+   "end": 17,
+   "ilo": "Develop digital content for libraries and manage website content using an appropriate Content Management System (CMS).",
+   "topics": [
+    "Digital Content Creation and Management for Libraries",
+    "Content Management Systems (CMS)",
+    "Practical Application of CMS"
+   ],
+   "tla": {
+    "f2f": [
+     "Lecture and Laboratory",
+     "Demonstration"
+    ],
+    "sync": [
+     "Online discussion and",
+     "demonstration",
+     "(via G-Meet)"
+    ],
+    "async": [
+     "Video Tutorials",
+     "(G-Classroom)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Library Website Content Challenge: Students will create digital content and manage website pages and posts using CMS for a sample library website.",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w18",
+   "label": "18",
+   "start": 18,
+   "end": 18,
+   "ilo": "Present a functional library website by demonstrating its features, content, and application of web development and content management concepts.",
+   "topics": [
+    "Final Project Presentation and Evaluation"
+   ],
+   "tla": {
+    "f2f": [
+     "Laboratory",
+     "Demonstration"
+    ],
+    "sync": [
+     "Online discussion and",
+     "demonstration",
+     "(via G-Meet)"
+    ],
+    "async": [
+     "Video Tutorials",
+     "(G-Classroom)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Final Library Website Presentation: Students will present and demonstrate their completed library website, explaining its features, design, content, and functionality.",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "exam",
+   "id": "final",
+   "name": "Final Examination",
+   "mode": "50% Pen & Paper: Objective & Subjective Type 50% Output-Based Test: Website Development"
+  }
+ ],
+ "grading": {
+  "components": [
+   {
+    "key": "standing",
+    "label": "Class Standing",
+    "pct": 40
+   },
+   {
+    "key": "prelim",
+    "label": "Preliminary Examination",
+    "pct": 20
+   },
+   {
+    "key": "midterm",
+    "label": "Midterm Examination",
+    "pct": 20
+   },
+   {
+    "key": "final",
+    "label": "Final Examination",
+    "pct": 20
+   }
+  ],
+  "breakdown": []
+ },
+ "readings": {
+  "basic": [
+   {
+    "heading": "Ebooks",
+    "items": [
+     "<i>Miller, J. B.</i> (2009). Internet Technologies and Information Services 2nd Edition.",
+     "<i>Smith, J. M.</i> (2021). Information Technology for Librarians and Information Professionals."
+    ]
+   },
+   {
+    "heading": "Books",
+    "items": [
+     "<i>Larsen, R.</i> (2013). Beginning HTML and CSS.",
+     "<i>Morris, T. F.</i> (2019). Web Development &amp; Design Foundation with HTML5 9th Edition. Pearson India Education Services Pvt. Ltd."
+    ]
+   }
+  ],
+  "extended": [
+   {
+    "heading": "https://scholarworks.sjsu.edu/libphilprac/2387/",
+    "items": []
+   },
+   {
+    "heading": "https://zenodo.org/records/15254933",
+    "items": []
+   },
+   {
+    "heading": "https://sprinpub.com/jess/article/view/jess.v1i2.583",
+    "items": []
+   }
+  ]
+ },
+ "source": {
+  "file": "OBTL-ICT102.docx",
+  "extracted": "2026-12-14"
+ }
+}

@@ -1,0 +1,427 @@
+{
+ "slug": "ELECTIVE3",
+ "code": "ELECTIVE 3",
+ "title": "IS Innovations and Technologies",
+ "units": "3 Units",
+ "prereq": "NONE",
+ "term": "",
+ "preparedBy": "",
+ "description": "This course examines the evolution of digital technologies and the innovative application of existing technologies, resources, and services. It includes an understanding of the role of innovation and design thinking play in new technology and is meant to equip the learners with knowledge on how to create and manage innovations at both organizational and personal level. Students will be required to explore the current body of literature /knowledge and conduct research process on a technological advancement’s innovation.",
+ "pilo": [
+  "Communicate effectively with a range of audiences. Communication skills include technical writing, presentation and negotiation, and numeracy.",
+  "Function effectively on teams (recognizing the different roles within a team and different ways of organizing teams) to accomplish a common goal.",
+  "Recognize the legal, social, ethical and professional issues involved in the exploitation of computer technology and be guided by the adoption of appropriate professional, ethical and legal practices both in the local and global community.",
+  "Recognize the need for and engage in an independent and life-long learning, planning self-learning and improving performance as the foundation for on-going professional development."
+ ],
+ "cilo": [
+  "Explain the concepts, principles, and applications of emerging Information Systems innovations and technologies.",
+  "Analyze the impact of digital transformation and emerging technologies on organizations, industries, and society.",
+  "Design, deploy, and evaluate a Campus Area Network (CAN) utilizing microwave antenna technology and wireless access points to support campus-wide connectivity.",
+  "Apply knowledge gained from seminars and educational field trips to real-world organizational contexts.",
+  "Demonstrate professionalism, teamwork, leadership, and ethical behavior during seminars, workshops, and field visits.",
+  "Prepare and present analytical reports, reflection papers, and innovation project outputs effectively.",
+  "Integrate industry insights and emerging technology trends into strategic Information Systems recommendations."
+ ],
+ "items": [
+  {
+   "type": "week",
+   "id": "w1",
+   "label": "1",
+   "start": 1,
+   "end": 1,
+   "ilo": "List the VMGO of the institution and the classroom rules and regulations. Identify the course outline and Grading system in the subject.",
+   "topics": [
+    "Course Orientation",
+    "Vision",
+    "Mission",
+    "Goal",
+    "Objective",
+    "Outline"
+   ],
+   "tla": {
+    "f2f": [
+     "Visual presentation/",
+     "Vision and Mission Analysis and Personal Alignment."
+    ],
+    "sync": [
+     "Online discussion and presentation",
+     "(via G-Meet)"
+    ],
+    "async": [
+     "Self-pace Learning",
+     "(G-Classroom)",
+     "Provide reading materials"
+    ]
+   },
+   "at": [
+    {
+     "text": "Rubric for assessing reflective essays and analyses.",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w2",
+   "label": "2",
+   "start": 2,
+   "end": 2,
+   "ilo": "Define innovation and its importance in society and organizations, Identify the CHED Guidelines for seminars and fieldtrips.",
+   "topics": [
+    "Introduction to New Innovation",
+    "CMO-NO.-1-S.-2023"
+   ],
+   "tla": {
+    "f2f": [
+     "Lecture Discussion"
+    ],
+    "sync": [
+     "Online discussion and presentation",
+     "(via G-Meet)"
+    ],
+    "async": [
+     "Research activity."
+    ]
+   },
+   "at": [
+    {
+     "text": "Recitation",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w3-4",
+   "label": "3-4",
+   "start": 3,
+   "end": 4,
+   "ilo": "Evaluate the cyber security practices and technological innovations of a company in addressing organizational needs and security challenges.",
+   "topics": [
+    "Cybersecurity Trends",
+    "Information Security",
+    "Data Privacy"
+   ],
+   "tla": {
+    "f2f": [
+     "Interactive Discussion"
+    ],
+    "sync": [
+     "Security case review."
+    ],
+    "async": [
+     "Self-pace Learning",
+     "Provide reading materials",
+     "(G-Classroom)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Reflection Paper",
+     "mco": null
+    },
+    {
+     "text": "Group Presentation",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w5-7",
+   "label": "5-7",
+   "start": 5,
+   "end": 7,
+   "ilo": "Explain the content of IoT and the application in real-world environment.",
+   "topics": [
+    "Internet of Things (IoT) and Smart Systems",
+    "• IoT Fundamentals",
+    "• IoT Architecture",
+    "• Sensors and Actuators",
+    "• Smart Homes",
+    "• Smart Cities",
+    "• Smart Agriculture",
+    "• Industrial IoT (IIoT)"
+   ],
+   "tla": {
+    "f2f": [
+     "Visual Presentation"
+    ],
+    "sync": [
+     "Online Discussion"
+    ],
+    "async": [
+     "Video Presentation"
+    ]
+   },
+   "at": [
+    {
+     "text": "Group Presentation on IoT Applications",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "exam",
+   "id": "prelim",
+   "name": "Preliminary Examination",
+   "mode": "Pen & Paper: Objective & Subjective Type"
+  },
+  {
+   "type": "week",
+   "id": "w8-9",
+   "label": "8-9",
+   "start": 8,
+   "end": 9,
+   "ilo": "Explain the concepts of Software-Defined Networking (SDN) and centralized network management.",
+   "topics": [
+    "Controller-Based Wireless Networks",
+    "Cloud-Managed Networking"
+   ],
+   "tla": {
+    "f2f": [
+     "Visual Presentation and discussion"
+    ],
+    "sync": [
+     "Webinar by Industry Expert."
+    ],
+    "async": [
+     "Read Real world -Challenge",
+     "Lots of Data, Not Enough Quality (G-Classroom)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Seminar Reflection",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w10-12",
+   "label": "10-12",
+   "start": 10,
+   "end": 12,
+   "ilo": "Design and Deploy Campus Area Network (CAN) Using Microwave Antennas and Wireless Access Points",
+   "topics": [
+    "Building bridge network using microwave antenna"
+   ],
+   "tla": {
+    "f2f": [
+     "Presentation and Discussion"
+    ],
+    "sync": [
+     "Lecture and Classroom Discussion",
+     "(via G-Meet)"
+    ],
+    "async": [
+     "Self-pace Learning",
+     "Different types of computer network devices.ppt"
+    ]
+   },
+   "at": [
+    {
+     "text": "Summative Test",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "exam",
+   "id": "midterm",
+   "name": "Midterm Examination",
+   "mode": "Pen & Paper: Objective & Subjective Type"
+  },
+  {
+   "type": "week",
+   "id": "w13-14",
+   "label": "13-14",
+   "start": 13,
+   "end": 14,
+   "ilo": "• Observe the implementation of ICT innovations in organizations. • Analyze the application of cybersecurity, Industry 4.0, and smart technologies in real-world environments. • Evaluate how organizations use innovative technologies to improve operations and services.",
+   "topics": [
+    "ICT Innovations in Industry",
+    "• Cybersecurity Trends",
+    "• Information Security",
+    "• Data Privacy",
+    "• Industry 4.0",
+    "• Smart Manufacturing",
+    "• Automation and Robotics",
+    "Industry Seminar with resource speakers"
+   ],
+   "tla": {
+    "f2f": [
+     "Educational Tour to ICT Office/Innovation Hub. Industry Seminar"
+    ],
+    "sync": [
+     "Online discussion and demonstration",
+     "(via G-Meet)"
+    ],
+    "async": [
+     "Self-pace Learning",
+     "Provide reading materials",
+     "(G-Classroom)"
+    ]
+   },
+   "at": [
+    {
+     "text": "• Educational Tour Observation Report",
+     "mco": null
+    },
+    {
+     "text": "• Industry Seminar Reflection Paper",
+     "mco": null
+    },
+    {
+     "text": "• Group Presentation",
+     "mco": null
+    },
+    {
+     "text": "• Participation in Post-Tour Discussion",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w15-16",
+   "label": "15-16",
+   "start": 15,
+   "end": 16,
+   "ilo": "Identify institutional or community problems that can be addressed through technology. Develop an innovative technology-based solution. Prepare a project proposal and implementation plan. Demonstrate teamwork and project management skills.",
+   "topics": [
+    "Innovation Project Planning and Development",
+    "• Design Thinking Process",
+    "• Problem Identification",
+    "• Project Planning",
+    "• Prototype Development",
+    "• Project Documentation",
+    "• Innovation Proposal"
+   ],
+   "tla": {
+    "f2f": [
+     "Portfolio presentation and reflection."
+    ],
+    "sync": [
+     "Project completion. Progress monitoring."
+    ],
+    "async": [
+     "Self-pace Learning",
+     "Provide reading materials",
+     "(G-Classroom)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Group Discussion and presentation",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w17-18",
+   "label": "17-18",
+   "start": 17,
+   "end": 18,
+   "ilo": "Present and defend the developed innovation projects. Evaluate the feasibility and impact of proposed solutions. Synthesize learning experiences gained throughout the course. Explore future technology trends and opportunities in digital entrepreneurship.",
+   "topics": [
+    "Course Synthesis and Innovation Showcase",
+    "• Future Technology Trends",
+    "• Digital Entrepreneurship",
+    "• Portfolio Presentation",
+    "• Course Reflection",
+    "• Innovation Project Defense"
+   ],
+   "tla": {
+    "f2f": [
+     "Innovation Project Presentation and Defense"
+    ],
+    "sync": [
+     "PowerPoint Presentation",
+     "Video Presentation"
+    ],
+    "async": [
+     "Provide Instruction how to create Shopee and Lazada seller account",
+     "(G-Classroom)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Innovation Portfolio",
+     "mco": null
+    },
+    {
+     "text": "Video Presentation",
+     "mco": null
+    },
+    {
+     "text": "Peer and Instructor Evaluation",
+     "mco": null
+    },
+    {
+     "text": "Individual Reflection Paper",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "exam",
+   "id": "final",
+   "name": "Final Examination",
+   "mode": "Objective & Subjective Type"
+  }
+ ],
+ "grading": {
+  "components": [
+   {
+    "key": "standing",
+    "label": "Class Standing",
+    "pct": 40
+   },
+   {
+    "key": "prelim",
+    "label": "Preliminary Examination",
+    "pct": 20
+   },
+   {
+    "key": "midterm",
+    "label": "Midterm Examination",
+    "pct": 20
+   },
+   {
+    "key": "final",
+    "label": "Final Examination",
+    "pct": 20
+   }
+  ],
+  "breakdown": []
+ },
+ "readings": {
+  "basic": [
+   {
+    "heading": "",
+    "items": [
+     "Stair, R., &amp; Reynolds, G. (2023). <i>Principles of Information Systems</i> (15th ed.). Cengage Learning."
+    ]
+   },
+   {
+    "heading": "Shelly, G. B., & Vermaat, M. E. Discovering Computers. Cengage Learning.",
+    "items": [
+     "Baltzan, P. (2023). <i>Business Driven Technology</i> (10th ed.). McGraw-Hill Education."
+    ]
+   }
+  ],
+  "extended": [
+   {
+    "heading": "CMO-NO.-1-S.-2023",
+    "items": []
+   }
+  ]
+ },
+ "source": {
+  "file": "OBTL-ELECTIVE3-IS-Innovations-2627.docx",
+  "extracted": "2026-12-14"
+ }
+}

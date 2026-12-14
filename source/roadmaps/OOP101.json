@@ -1,0 +1,515 @@
+{
+ "slug": "OOP101",
+ "code": "OOP101",
+ "title": "OBJECT ORIENTED PROGRAMMING",
+ "units": "3",
+ "prereq": "CC103",
+ "term": "2026-2027, First Semester",
+ "preparedBy": "MR. RANDY B. FAMILARA",
+ "description": "This course introduces the principles and practices of Object-Oriented Programming (OOP) using a modern programming language such as Java. It focuses on the analysis, design, implementation, testing, and maintenance of software applications using object-oriented concepts including classes, objects, encapsulation, abstraction, inheritance, polymorphism, constructors, method overloading, and exception handling. Students will apply these concepts in developing modular, reusable, and maintainable programs while employing problem-solving techniques and industry-standard coding practices. The course also emphasizes the design of simple information system components through object-oriented analysis and design methodologies.",
+ "pilo": [
+  "Apply knowledge of business processes, computing, mathematics and social sciences appropriate to Information Systems.",
+  "Analyze a problem, identify and define the computing requirements with respect to organizational factors appropriate to its solution and plan strategies for their solution.",
+  "Evaluate information systems in terms of general quality attributes and possible trade-offs presented within the given requirement.",
+  "Deploy and use effectively skills, tools and techniques necessary for information systems practice.",
+  "Function effectively on teams (recognizing the different roles within a team and different ways of organizing teams) to accomplish a common goal."
+ ],
+ "cilo": [
+  "Analyze organizational problems and design appropriate information system solutions by applying concepts from business processes, computing, mathematics, and related disciplines while considering organizational requirements and constraints.",
+  "Develop, deploy, and evaluate information system solutions using appropriate tools, technologies, and collaborative teamwork practices to achieve project objectives effectively and professionally."
+ ],
+ "items": [
+  {
+   "type": "week",
+   "id": "w1",
+   "label": "1",
+   "start": 1,
+   "end": 1,
+   "ilo": "Justify if the activities of the school are aligned to the VMGOs of the school",
+   "topics": [
+    "Vision, Mission, Goals, and Objectives of the City College of Calapan"
+   ],
+   "tla": {
+    "f2f": [
+     "Lectures with slides and visuals"
+    ],
+    "sync": [
+     "Lectures with slides and visuals. (via G-Meet)"
+    ],
+    "async": [
+     "Lectures/PowerPoint Presentation"
+    ]
+   },
+   "at": [
+    {
+     "text": "Individual Assessment: Identifying ones VMGO",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w2",
+   "label": "2",
+   "start": 2,
+   "end": 2,
+   "ilo": "Construct Java classes with appropriate instance variables, constructors, and object instantiation techniques.",
+   "topics": [
+    "Object-Oriented Programming Concepts",
+    "Java Class Structure",
+    "Instance Variables (Fields)",
+    "Constructors (Default and Parameterized)",
+    "Object Instantiation",
+    "Creating and Invoking Objects"
+   ],
+   "tla": {
+    "f2f": [
+     "Lecture and live coding on Java classes, objects, and constructors"
+    ],
+    "sync": [
+     "Live Coding Session (via G-Meet)",
+     "Open Forum (via G-Meet)"
+    ],
+    "async": [
+     "Reading Materials (G-Classroom)",
+     "Recorded Lecture (G-Classroom)",
+     "Coding Drill (G-Classroom)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Laboratory Exercise 1: Creating Classes and Objects",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w3",
+   "label": "3",
+   "start": 3,
+   "end": 3,
+   "ilo": "Develop modular Java programs using methods, static members, and overloaded methods and constructors.",
+   "topics": [
+    "Methods in Java",
+    "Method Parameters and Return Values",
+    "Static Variables and Static Methods",
+    "Method Overloading",
+    "Constructor Overloading",
+    "Modular Program Design"
+   ],
+   "tla": {
+    "f2f": [
+     "Guided programming on methods and overloading"
+    ],
+    "sync": [
+     "Code Review Session (via G-Meet)",
+     "Debugging Workshop (via G-Meet)"
+    ],
+    "async": [
+     "Programming Exercises (G-Classroom)",
+     "Recorded Demo (G-Classroom)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Programming Exercise 1: Method and Constructor Overloading",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w4",
+   "label": "4",
+   "start": 4,
+   "end": 4,
+   "ilo": "Implement encapsulation by applying appropriate access modifiers and accessor methods in Java classes.",
+   "topics": [
+    "Encapsulation Principle",
+    "Access Modifiers (public, private, protected, package-private)",
+    "Getter and Setter Methods",
+    "Information Hiding",
+    "Data Integrity and Object Security"
+   ],
+   "tla": {
+    "f2f": [
+     "Demonstration of encapsulation and access modifiers"
+    ],
+    "sync": [
+     "Virtual Consultation (via G-Meet)",
+     "Program Demonstration (via G-Meet)"
+    ],
+    "async": [
+     "Code Analysis Activity (G-Classroom)",
+     "Supplementary Readings (G-Classroom)"
+    ]
+   },
+   "at": []
+  },
+  {
+   "type": "week",
+   "id": "w5-6",
+   "label": "5-6",
+   "start": 5,
+   "end": 6,
+   "ilo": "Develop object-oriented applications that effectively utilize inheritance and polymorphism.",
+   "topics": [
+    "Inheritance Concepts",
+    "Superclass and Subclass Relationships",
+    "extends Keyword",
+    "Method Overriding",
+    "Polymorphism",
+    "Dynamic Method Dispatch",
+    "super Keyword"
+   ],
+   "tla": {
+    "f2f": [
+     "Lecture and laboratory activities on inheritance and polymorphism"
+    ],
+    "sync": [
+     "Inheritance and Polymorphism Workshop (via G-Meet)",
+     "Problem-Solving Session (via G-Meet)"
+    ],
+    "async": [
+     "Inheritance Coding Challenge (G-Classroom)",
+     "Video Tutorials (G-Classroom)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Practical Programming Assessment: Inheritance and Polymorphism Application",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "exam",
+   "id": "prelim",
+   "name": "Preliminary Examination",
+   "mode": "Pen & Paper: Objective & Subjective Type"
+  },
+  {
+   "type": "week",
+   "id": "w7-8",
+   "label": "7-8",
+   "start": 7,
+   "end": 8,
+   "ilo": "Design Java applications using abstract classes and interfaces to achieve abstraction and flexibility.",
+   "topics": [
+    "Abstraction in Object-Oriented Programming",
+    "Abstract Classes",
+    "Abstract Methods",
+    "Interfaces",
+    "Implementing Interfaces",
+    "Differences between Abstract Classes and Interfaces"
+   ],
+   "tla": {
+    "f2f": [
+     "Lecture and coding exercises on abstract classes and interfaces"
+    ],
+    "sync": [
+     "Abstract Class and Interface Consultation (via G-Meet)"
+    ],
+    "async": [
+     "Abstract Class Exercises (G-Classroom)",
+     "Interface Coding Activity (G-Classroom)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Laboratory Exercise 3: Implementing Abstract Classes and Interfaces",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w9",
+   "label": "9",
+   "start": 9,
+   "end": 9,
+   "ilo": "Organize Java applications by implementing packages that improve maintainability and code modularity.",
+   "topics": [
+    "Java Packages",
+    "Creating Packages",
+    "Import Statements",
+    "Package Naming Conventions",
+    "Code Organization and Modularization"
+   ],
+   "tla": {
+    "f2f": [
+     "Demonstration on creating and organizing Java packages"
+    ],
+    "sync": [
+     "Package Structure Discussion (via G-Meet)"
+    ],
+    "async": [
+     "Package Organization Exercise (G-Classroom)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Programming Exercise 2: Package Organization",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w10",
+   "label": "10",
+   "start": 10,
+   "end": 10,
+   "ilo": "Create graphical user interfaces using Swing layout managers and container components.",
+   "topics": [
+    "Introduction to Java Swing",
+    "Swing Architecture",
+    "Containers (JFrame, JPanel)",
+    "Layout Managers (FlowLayout, BorderLayout, GridLayout)",
+    "GUI Design Principles"
+   ],
+   "tla": {
+    "f2f": [
+     "Hands-on workshop on Swing layout managers"
+    ],
+    "sync": [
+     "GUI Demonstration (via G-Meet)",
+     "Layout Troubleshooting Session (via G-Meet)"
+    ],
+    "async": [
+     "Swing Layout Video Tutorial (G-Classroom)",
+     "GUI Practice Activity (G-Classroom)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Laboratory Exercise 4: Swing Layout Managers",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w11-12",
+   "label": "11-12",
+   "start": 11,
+   "end": 12,
+   "ilo": "Develop Java Swing applications that incorporate standard GUI components for user interaction.",
+   "topics": [
+    "Swing Components",
+    "JLabel",
+    "JTextField",
+    "JButton",
+    "JCheckBox",
+    "JRadioButton",
+    "JComboBox",
+    "JTextArea"
+   ],
+   "tla": {
+    "f2f": [
+     "Guided development of forms using Swing components"
+    ],
+    "sync": [
+     "Swing Component Demonstration (via G-Meet)",
+     "Live Coding (via G-Meet)"
+    ],
+    "async": [
+     "GUI Component Laboratory (G-Classroom)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Mini Project 1: Basic Java Swing Application",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "exam",
+   "id": "midterm",
+   "name": "Midterm Examination",
+   "mode": "Output-based and Pen & Paper: Application Development and Objective & Subjective Type"
+  },
+  {
+   "type": "week",
+   "id": "w13-14",
+   "label": "13-14",
+   "start": 13,
+   "end": 14,
+   "ilo": "Construct menu-driven Java Swing applications utilizing JMenuBar, JMenu, JMenuItem, and popup menus.",
+   "topics": [
+    "Swing Menu Components",
+    "JMenuBar",
+    "JMenu",
+    "JMenuItem",
+    "JCheckBoxMenuItem",
+    "JRadioButtonMenuItem",
+    "Popup Menus (JPopupMenu)"
+   ],
+   "tla": {
+    "f2f": [
+     "Laboratory workshop on creating menus using Swing"
+    ],
+    "sync": [
+     "Menu Implementation Demonstration (via G-Meet)"
+    ],
+    "async": [
+     "Menu Implementation Activity (G-Classroom)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Laboratory Exercise 5: Menu-Driven Java Swing Application",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w15-16",
+   "label": "15-16",
+   "start": 15,
+   "end": 16,
+   "ilo": "Implement Action Listeners to create interactive and event-driven Java Swing applications.",
+   "topics": [
+    "Event-Driven Programming",
+    "Event Model in Java",
+    "ActionListener Interface",
+    "Event Objects (ActionEvent)",
+    "Registering Event Listeners",
+    "Handling User Events"
+   ],
+   "tla": {
+    "f2f": [
+     "Coding workshop on Action Listeners and event handling"
+    ],
+    "sync": [
+     "Event Handling Workshop (via G-Meet)",
+     "Code Debugging Session (via G-Meet)"
+    ],
+    "async": [
+     "Event Handling Coding Challenge (G-Classroom)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Programming Exercise 3: Event-Driven GUI Application",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w17-18",
+   "label": "17-18",
+   "start": 17,
+   "end": 18,
+   "ilo": "Develop and present a functional Java Swing application that integrates object-oriented principles and graphical user interface design.",
+   "topics": [
+    "Application Design Process",
+    "Object-Oriented Analysis and Design",
+    "Integration of OOP Concepts",
+    "GUI Application Development",
+    "Code Documentation Standards",
+    "Project Testing and Debugging",
+    "Project Presentation Techniques"
+   ],
+   "tla": {
+    "f2f": [
+     "Supervised project development, consultation, and presentation"
+    ],
+    "sync": [
+     "Project Consultation (via G-Meet)",
+     "Project Defense and Feedback Session (via G-Meet)"
+    ],
+    "async": [
+     "Project Documentation Submission (G-Classroom)",
+     "Project Progress Reports (G-Classroom)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Final Project (Java Swing Application), Documentation, Demonstration, and Oral Presentation",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "exam",
+   "id": "final",
+   "name": "Final Examination",
+   "mode": "Output-based: Project Development and Presentation"
+  }
+ ],
+ "grading": {
+  "components": [
+   {
+    "key": "standing",
+    "label": "Class Standing",
+    "pct": 40
+   },
+   {
+    "key": "prelim",
+    "label": "Preliminary Examination",
+    "pct": 20
+   },
+   {
+    "key": "midterm",
+    "label": "Midterm Examination",
+    "pct": 20
+   },
+   {
+    "key": "final",
+    "label": "Final Examination",
+    "pct": 20
+   }
+  ],
+  "breakdown": [
+   {
+    "label": "Input",
+    "detail": "Attendance, Quizzes, and Assignments",
+    "pct": 30
+   },
+   {
+    "label": "Process",
+    "detail": "Recitation and Class Participation",
+    "pct": 30
+   },
+   {
+    "label": "Outcomes",
+    "detail": "Laboratory Activities and Programming Exercises",
+    "pct": 40
+   }
+  ]
+ },
+ "readings": {
+  "basic": [
+   {
+    "heading": "Books",
+    "items": [
+     "Sierra, K., &amp; Bates, B. (2022). <i>Head First Java</i> (3rd Edition). O'Reilly Media.",
+     "Schildt, H. (2021). Java: The Complete Reference. McGraw-Hill Education.",
+     "Lassoff, M. (2021). Java Programming for Beginners. Packt Publishing.",
+     "Horstmann, C. S. (2021). Core Java Volume I - Fundamentals. Pearson.",
+     "Urma, R.-G., Fusco, M., &amp; Mycroft, A. (2021). Modern Java in Action: Lambdas, streams, functional and reactive programming. Manning Publications."
+    ]
+   }
+  ],
+  "extended": [
+   {
+    "heading": "",
+    "items": [
+     "Deitel, P. J., &amp; Deitel, H. M. (2023). <i>Java: How to Program</i> (12th Edition). Pearson Education.",
+     "Oracle Corporation. (n.d.). <i>The Java™ tutorials</i>. https://docs.oracle.com/javase/tutorial/.",
+     "Liang, Y. D. (2023). <i>Introduction to Java Programming and Data Structures</i> (13th Edition). Pearson.",
+     "Horstmann, C. S. (2021). <i>Core Java Volume I-Fundamentals</i> (12th Edition). Pearson."
+    ]
+   }
+  ]
+ },
+ "source": {
+  "file": "OBTL-OOP101-2627-1st-sem.docx",
+  "extracted": "2026-12-14"
+ }
+}

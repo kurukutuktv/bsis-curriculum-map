@@ -1,0 +1,472 @@
+{
+ "slug": "DM103",
+ "code": "DM 103",
+ "title": "Business Process Management",
+ "units": "3",
+ "prereq": "DM 101",
+ "term": "2nd Semester, A.Y. 2026-2027",
+ "preparedBy": "MR. JOHN DENIELLE D. IGNACIO",
+ "description": "This course looks ways in which business processes can be analyzed, redesigned, and improved. These processes take place in a single organization but may need to interact with processes in other organizations. Business Process Management (BPM) is concerned with the concepts, methods, and techniques that support design, administration, configuration, enactment and analysis of business process.",
+ "pilo": [
+  "The graduates of this program have the ability to:",
+  "Analyze a problem, identify and define the computing requirements with respect to organizational factors appropriate to its solution and plan strategies for their solution.",
+  "Evaluate information systems in terms of general quality attributes and possible trade-offs presented within the given requirement.",
+  "Design, implement, and evaluate information systems, processes, components, or programs, and to source cost-benefit efficient alternatives to meet desired needs, goals and constraints.",
+  "Use knowledge and understanding of enterprises in modeling and design of information systems.",
+  "Deploy and use effectively skills, tools and techniques necessary for information systems practice."
+ ],
+ "cilo": [
+  "Use systems thinking in modeling ang analyzing business processes.",
+  "Rethink processes to simplify business operations"
+ ],
+ "items": [
+  {
+   "type": "week",
+   "id": "w1",
+   "label": "1",
+   "start": 1,
+   "end": 1,
+   "ilo": "Give examples where the Philosophy, Vision, and Mission statements of the CCC can be applied personally. Identify the course outline and Grading system in the subject.",
+   "topics": [
+    "Course Orientation",
+    "(Vision; Mission; Goals; Objectives; Outlines)"
+   ],
+   "tla": {
+    "f2f": [
+     "Small group discussion",
+     "Recitation and sharing its importance"
+    ],
+    "sync": [
+     "Explain the Philosophy, Vision, and Mission Statements of the CCC through gmeet."
+    ],
+    "async": [
+     "Research and explain the Philosophy, Vision, and Mission statements of the CCC"
+    ]
+   },
+   "at": [
+    {
+     "text": "Recitation of the Philosophy, Vision, and Mission Statements of the CCC.",
+     "mco": null
+    },
+    {
+     "text": "Share insights from the small group discussion.",
+     "mco": null
+    },
+    {
+     "text": "Self-evaluation",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w2-3",
+   "label": "2-3",
+   "start": 2,
+   "end": 3,
+   "ilo": "Discuss the Introduction to Business Process Management",
+   "topics": [
+    "Introduction to Business Process Management",
+    "Key Concepts and Important Terms",
+    "Benefits of BPM",
+    "Processes everywhere",
+    "Ingredients of a Business Process",
+    "Origins and History of BPM",
+    "The BPM Life Cycle"
+   ],
+   "tla": {
+    "f2f": [
+     "Collaborative Discussion",
+     "PowerPoint Presentation"
+    ],
+    "sync": [
+     "Collaborative",
+     "Discussion and",
+     "Video Presentation"
+    ],
+    "async": [
+     "Powerpoint",
+     "(G-Classroom)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Quiz",
+     "mco": null
+    },
+    {
+     "text": "Roleplay",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w4",
+   "label": "4",
+   "start": 4,
+   "end": 4,
+   "ilo": "Explain the logic of the balanced score card using the strategy map notation of Kaplan & Norton. Evaluate the Process Identification",
+   "topics": [
+    "Process Identification",
+    "Focusing on Key Processes",
+    "Designing a Process Architecture"
+   ],
+   "tla": {
+    "f2f": [
+     "Lecture",
+     "Brainstorming"
+    ],
+    "sync": [
+     "Online Discussion"
+    ],
+    "async": [
+     "Powerpoint",
+     "(G-Classroom)",
+     "Situational Analysis"
+    ]
+   },
+   "at": [
+    {
+     "text": "Reflection Paper",
+     "mco": null
+    },
+    {
+     "text": "Recitation",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w5-6",
+   "label": "5-6",
+   "start": 5,
+   "end": 6,
+   "ilo": "Apply the Essential Process Modeling through a case study.",
+   "topics": [
+    "Essential Process Modeling",
+    "First Steps with BPMN",
+    "Branching and Merging"
+   ],
+   "tla": {
+    "f2f": [
+     "Powerpoint presentation",
+     "Interactive Discussion",
+     "Think Pair Share"
+    ],
+    "sync": [
+     "Panel Discussion"
+    ],
+    "async": [
+     "Powerpoint",
+     "(G-Classroom)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Group Activity",
+     "mco": null
+    },
+    {
+     "text": "Case Study: The case of a Multinational Manufacturing Company",
+     "mco": null
+    },
+    {
+     "text": "Recitation",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "exam",
+   "id": "prelim",
+   "name": "Preliminary Examination",
+   "mode": "Pen & Paper: Objective & Subjective Type"
+  },
+  {
+   "type": "week",
+   "id": "w7-8",
+   "label": "7-8",
+   "start": 7,
+   "end": 8,
+   "ilo": "Explain the Process Discovery",
+   "topics": [
+    "Process Discovery",
+    "The setting of Process Discovery",
+    "Discovery Methods",
+    "Process Modeling Method"
+   ],
+   "tla": {
+    "f2f": [
+     "Lecture",
+     "Output Presentation"
+    ],
+    "sync": [
+     "Powerpoint presentation"
+    ],
+    "async": [
+     "Upload Powerpoint presentation in google classroom."
+    ]
+   },
+   "at": [
+    {
+     "text": "Quiz",
+     "mco": null
+    },
+    {
+     "text": "Group Activity",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w9",
+   "label": "9",
+   "start": 9,
+   "end": 9,
+   "ilo": "Identify the Process Model",
+   "topics": [
+    "Process Model Quality Assurance"
+   ],
+   "tla": {
+    "f2f": [
+     "Collaborative Discussion"
+    ],
+    "sync": [
+     "Collaborative Discussion"
+    ],
+    "async": [
+     "Upload Powerpoint presentation in google classroom.)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Recitation",
+     "mco": null
+    },
+    {
+     "text": ".",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w10-12",
+   "label": "10-12",
+   "start": 10,
+   "end": 12,
+   "ilo": "Discuss the Qualitative Process Analysis",
+   "topics": [
+    "Qualitative Process Analysis",
+    "Value-Added Analysis",
+    "Root Cause Analytics",
+    "Quantitative Process Analysis",
+    "Performance Measures",
+    "Flow Analysis",
+    "Queues",
+    "Simulation"
+   ],
+   "tla": {
+    "f2f": [
+     "Brainstorming",
+     "Panel Discussion"
+    ],
+    "sync": [
+     "PowerPoint Presentation"
+    ],
+    "async": [
+     "Upload the Leaning Resource Material in google classroom"
+    ]
+   },
+   "at": [
+    {
+     "text": "Group Activity",
+     "mco": null
+    },
+    {
+     "text": "“Analyzing Qualitative and Quantitative Process Techniques",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "exam",
+   "id": "midterm",
+   "name": "Midterm Examination",
+   "mode": "Pen & Paper: Objective & Subjective Type"
+  },
+  {
+   "type": "week",
+   "id": "w13-14",
+   "label": "13-14",
+   "start": 13,
+   "end": 14,
+   "ilo": "Explain the fundamental significance of process redesign, including it’s core concepts and the heuristic methods used to creatively enhance processes.",
+   "topics": [
+    "Process Redesign",
+    "The Essence of Process Redesign",
+    "Heuristic Process Redesign"
+   ],
+   "tla": {
+    "f2f": [
+     "Collaborative Discussion"
+    ],
+    "sync": [
+     "Collaborative Discussion",
+     "Case Study"
+    ],
+    "async": [
+     "Reflection Activity"
+    ]
+   },
+   "at": [
+    {
+     "text": "Recitation",
+     "mco": null
+    },
+    {
+     "text": "Presentation",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w15-16",
+   "label": "15-16",
+   "start": 15,
+   "end": 16,
+   "ilo": "Evaluate the concept of process automation and identify potential challenges associated with introducing a Business Process Management System (BPMS)",
+   "topics": [
+    "Process Automation",
+    "Automating Business Processes",
+    "Advantages of Introducing a BPMS",
+    "Challenges of Introducing a BPMS"
+   ],
+   "tla": {
+    "f2f": [
+     "Comprehensive Discussion",
+     "Case Study"
+    ],
+    "sync": [
+     "Comprehensive Discussion",
+     "Video Presentation"
+    ],
+    "async": [
+     "Situational Analysis"
+    ]
+   },
+   "at": [
+    {
+     "text": "Video Presentation",
+     "mco": null
+    },
+    {
+     "text": "Quiz",
+     "mco": null
+    },
+    {
+     "text": "Essay",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w17-18",
+   "label": "17-18",
+   "start": 17,
+   "end": 18,
+   "ilo": "Apply process intelligence’s role, methods, and applications for more efficient and effective business process enhancement",
+   "topics": [
+    "Process Intelligence"
+   ],
+   "tla": {
+    "f2f": [
+     "Collaborative Discussion",
+     "Debate"
+    ],
+    "sync": [
+     "Online Discussion"
+    ],
+    "async": [
+     "Upload the Learning Resource Material in Google Classroom"
+    ]
+   },
+   "at": [
+    {
+     "text": "Group Activity",
+     "mco": null
+    },
+    {
+     "text": "Defense of their final output for Business Performance Analysis.",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "exam",
+   "id": "final",
+   "name": "Final Examination",
+   "mode": "Performance Based Output (Business Performance Analysis Presentation)"
+  }
+ ],
+ "grading": {
+  "components": [
+   {
+    "key": "standing",
+    "label": "Class Standing",
+    "pct": 40
+   },
+   {
+    "key": "prelim",
+    "label": "Preliminary Examination",
+    "pct": 20
+   },
+   {
+    "key": "midterm",
+    "label": "Midterm Examination",
+    "pct": 20
+   },
+   {
+    "key": "final",
+    "label": "Final Examination",
+    "pct": 20
+   }
+  ],
+  "breakdown": []
+ },
+ "readings": {
+  "basic": [
+   {
+    "heading": "Books",
+    "items": [
+     "Dumas, M., La Rosa, M., Mendling, J., &amp; Reijers, H. A. (2018). Fundamentals of business process management (2nd ed.). Springer Berlin.",
+     "Jeston, J. (2022). Business process management: Practical guidelines to successful implementations (5th ed.). Routledge.",
+     "Hammer, M., &amp; Champy, J. (1993). Reengineering the corporation: A manifesto for business revolution. HarperBusiness."
+    ]
+   }
+  ],
+  "extended": [
+   {
+    "heading": "",
+    "items": [
+     "Rosemann, M., &amp; vom Brocke, J. (2014). Ten principles of good business process management. Business Process Management Journal, 20(4), 530-548.",
+     "van der Aalst, W. M. P. (2013). Business process management: A comprehensive survey. ISRN Software Engineering, 2013(1), 1-37.",
+     "Baporikar, N. (2016). Business process management. International Journal of Productivity Management and Assessment Technologies, 4(2), 49-62.",
+     "Zhang, X., &amp; Wang, J. (2018). A systematic literature review on business process management and artificial intelligence. In Proceedings of the 2018 International Conference on Information Systems and Management (pp. 1-8).",
+     "Kumar, S., &amp; Tripathi, A. (2021). Business process management for sustainable development: A systematic review. In Proceedings of the 2021 International Conference on Sustainable Development Goals (pp. 1-6).",
+     "IBM Institute for Business Value. (2020). Business process management: A case study of digital transformation.",
+     "McKinsey &amp; Company. (2018). Transforming operations through business process management."
+    ]
+   }
+  ]
+ },
+ "source": {
+  "file": "OBTL-DM103-2627.docx",
+  "extracted": "2026-12-14"
+ }
+}

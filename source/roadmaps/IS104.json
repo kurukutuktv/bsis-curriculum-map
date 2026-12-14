@@ -1,0 +1,477 @@
+{
+ "slug": "IS104",
+ "code": "IS 104",
+ "title": "SYSTEM ANALYSIS AND DESIGN",
+ "units": "3",
+ "prereq": "NONE",
+ "term": "2nd Semester, A.Y. 2026-2027",
+ "preparedBy": "JEREMIAH C. DELIZO",
+ "description": "This course covers the different phases of systems development focusing on analysis and design. Students will learn about the groups of people involved in systems development and the different methods, tools and techniques used in systems analysis and design. Feasibility study, requirements definition and design and development documentation will be covered.",
+ "pilo": [
+  "1. Apply knowledge of business processes, computing, mathematics and social sciences appropriate to Information Systems.",
+  "2. Analyze a problem, identify and define the computing requirements with respect to organizational factors appropriate to its solution and plan strategies for their solution.",
+  "3. Evaluate information systems in terms of general quality attributes and possible trade-offs presented within the given requirement",
+  "4. Design, implement, and evaluate information systems, processes, components, or programs and to source cost-benefit efficient alternatives to meet desired needs, goals and constraints",
+  "5. Use knowledge and understanding of enterprises in modeling and design on information systems",
+  "6. Deploy and use effective skills, tools and techniques necessary for information systems",
+  "7. Function effectively on teams (recognizing the different roles within a team and different ways of recognizing teams) to accomplish a common goal."
+ ],
+ "cilo": [
+  "1. Use systems thinking to analyze business processes and identify problems and opportunities that can be solved and supported by technology solutions.",
+  "2. Apply appropriate tools, methods, models/techniques in systems analysis and design.",
+  "3. Develop and defend a project design proposal to different audiences."
+ ],
+ "items": [
+  {
+   "type": "week",
+   "id": "w1",
+   "label": "1",
+   "start": 1,
+   "end": 1,
+   "ilo": "Justify if the activities of the school are aligned to the VMP of the school. Share insights about the content of the course",
+   "topics": [
+    "Vision, Mission, and Philosophy of City College of Calapan",
+    "Course Introduction and Policies"
+   ],
+   "tla": {
+    "f2f": [
+     "Self-Reflection",
+     "Identifying the expectations"
+    ],
+    "sync": [
+     "Explain the Philosophy, Vision, and Mission Statements of the CCC through gmeet."
+    ],
+    "async": [
+     "Research and explain the Philosophy, Vision, and Mission statements of the CCC"
+    ]
+   },
+   "at": [
+    {
+     "text": "Recitation of the Philosophy, Vision, and Mission Statements of the CCC.",
+     "mco": null
+    },
+    {
+     "text": "Share insights from the small group discussion.",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w2-3",
+   "label": "2-3",
+   "start": 2,
+   "end": 3,
+   "ilo": "Use systems thinking to analyze business processes and identify problems and opportunities that can be solved and supported by technology solutions.",
+   "topics": [
+    "Concepts of Systems Analysis and Design",
+    "Introduction to Systems Analysis and Design",
+    "Properties of a System",
+    "Types of Systems",
+    "Systems Models",
+    "Categories of Information Systems Request",
+    "Problem and Opportunity"
+   ],
+   "tla": {
+    "f2f": [
+     "Collaborative Discussion"
+    ],
+    "sync": [
+     "Collaborative Discussion"
+    ],
+    "async": [
+     "Uploading the Powerpoint presentation in google classroom"
+    ]
+   },
+   "at": [
+    {
+     "text": "Recitation",
+     "mco": null
+    },
+    {
+     "text": "Quiz",
+     "mco": null
+    },
+    {
+     "text": "Reflective Dialog",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w4-5",
+   "label": "4-5",
+   "start": 4,
+   "end": 5,
+   "ilo": "Explain the Software Development Life Cycle (SDLC), including its importance, various models, methodologies, and best practices",
+   "topics": [
+    "Essentials of Software Development and Best Practices",
+    "Software Development Life Cycle (SDLC)",
+    "Importance of SDLC"
+   ],
+   "tla": {
+    "f2f": [
+     "Collaborative Discussion"
+    ],
+    "sync": [
+     "Lecture and Discussions via Google Meet"
+    ],
+    "async": [
+     "Preparing the script for the Role-Playing Activity",
+     "Case Study Analysis"
+    ]
+   },
+   "at": [
+    {
+     "text": "Quiz",
+     "mco": null
+    },
+    {
+     "text": "Recitation",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w6",
+   "label": "6",
+   "start": 6,
+   "end": 6,
+   "ilo": "Evaluate the components involved in materializing a project through the analysis of various mini business cases.",
+   "topics": [
+    "Project Initiation and Identification"
+   ],
+   "tla": {
+    "f2f": [
+     "Lecture and Discussions"
+    ],
+    "sync": [
+     "Lecture and Discussions via Google Meet"
+    ],
+    "async": [
+     "Lecture Slides/Materials through Google Classroom"
+    ]
+   },
+   "at": [
+    {
+     "text": "Recitation",
+     "mco": null
+    },
+    {
+     "text": "Reflective Dialog",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "exam",
+   "id": "prelim",
+   "name": "Preliminary Examination",
+   "mode": ""
+  },
+  {
+   "type": "week",
+   "id": "w7-8",
+   "label": "7-8",
+   "start": 7,
+   "end": 8,
+   "ilo": "Identify the problem or opportunity in the given business case, and then explore and evaluate feasible solutions for addressing it.",
+   "topics": [
+    "Project Feasibilty"
+   ],
+   "tla": {
+    "f2f": [
+     "Collaborative Discussion"
+    ],
+    "sync": [
+     "Lecture and Discussions via Google Meet"
+    ],
+    "async": [
+     "Lecture Slides/Materials through Google Classroom"
+    ]
+   },
+   "at": [
+    {
+     "text": "Assignment",
+     "mco": null
+    },
+    {
+     "text": "Recitation",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w9-10",
+   "label": "9-10",
+   "start": 9,
+   "end": 10,
+   "ilo": "Explain the project selection and management concepts, principles, and processes through active participation in oral recitation and written assessments.",
+   "topics": [
+    "Project Selection and Management"
+   ],
+   "tla": {
+    "f2f": [
+     "Collaborative Discussion"
+    ],
+    "sync": [
+     "Lecture and Discussions via Google Meet"
+    ],
+    "async": [
+     "Lecture Slides/Materials through Google Classroom"
+    ]
+   },
+   "at": [
+    {
+     "text": "Recitation",
+     "mco": null
+    },
+    {
+     "text": "Reflective Dialog",
+     "mco": null
+    },
+    {
+     "text": "Quiz",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w11-12",
+   "label": "11-12",
+   "start": 11,
+   "end": 12,
+   "ilo": "Evaluate the components involved in materializing a project through the analysis of various mini business cases.",
+   "topics": [
+    "Project Initiation and Identification"
+   ],
+   "tla": {
+    "f2f": [
+     "Lecture",
+     "Group Discussion"
+    ],
+    "sync": [
+     "Lecture and Discussions via Google Meet"
+    ],
+    "async": [
+     "Lecture Slides/Materials through Google Classroom"
+    ]
+   },
+   "at": [
+    {
+     "text": "Recitation",
+     "mco": null
+    },
+    {
+     "text": "Reflective Dialog",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "exam",
+   "id": "midterm",
+   "name": "Midterm Examination",
+   "mode": ""
+  },
+  {
+   "type": "week",
+   "id": "w13-14",
+   "label": "13-14",
+   "start": 13,
+   "end": 14,
+   "ilo": "Draw data flow diagrams in a sequence, from general to specific and use process description tools, including structured English, decision tables, and decision trees",
+   "topics": [
+    "Data and Process Modeling",
+    "(Data Flow Diagram Data Dictionary",
+    "Process Description Tools Logical Versus Physical Models)"
+   ],
+   "tla": {
+    "f2f": [
+     "Lecture / Demonstration",
+     "Guided Hands-on Computer Laboratory Sessions"
+    ],
+    "sync": [
+     "Lecture and Discussions",
+     "via Google Meet",
+     "Program Code Demonstration via Google Meet"
+    ],
+    "async": [
+     "Lecture Slides/Materials",
+     "through Google Classroom"
+    ]
+   },
+   "at": [
+    {
+     "text": "Assignment",
+     "mco": null
+    },
+    {
+     "text": "Recitation",
+     "mco": null
+    },
+    {
+     "text": "Laboratory Exercises",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w15",
+   "label": "15",
+   "start": 15,
+   "end": 15,
+   "ilo": "Translate mission objectives, operations, and tasks into a set of capability requirements that can be transformed into a physical design solution",
+   "topics": [
+    "Use Case Diagram Descriptors, Events & Event Tables",
+    "Actors and Use Cases"
+   ],
+   "tla": {
+    "f2f": [
+     "Lecture / Demonstration",
+     "Feedback Session"
+    ],
+    "sync": [
+     "Lecture and Discussions via Google Meet"
+    ],
+    "async": [
+     "Lecture Slides/Materials through Google Classroom",
+     "Case Scenario"
+    ]
+   },
+   "at": [
+    {
+     "text": "Recitation",
+     "mco": null
+    },
+    {
+     "text": "Reflective Dialog",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w16-18",
+   "label": "16-18",
+   "start": 16,
+   "end": 18,
+   "ilo": "Create and present the result of systems analysis and design document (proposal) and compare the existing system to the proposed System",
+   "topics": [
+    "Final Project"
+   ],
+   "tla": {
+    "f2f": [
+     "Feedback Session",
+     "Finalizing the Final Documentation"
+    ],
+    "sync": [
+     "Discussions via Google Meet",
+     "Final Project Requirements and Instructions"
+    ],
+    "async": [
+     "Final Project Requirements and Instructions"
+    ]
+   },
+   "at": [
+    {
+     "text": "Group Presentation",
+     "mco": null
+    },
+    {
+     "text": "Documentation Submission",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "exam",
+   "id": "final",
+   "name": "Final Examination",
+   "mode": ""
+  }
+ ],
+ "grading": {
+  "components": [
+   {
+    "key": "standing",
+    "label": "Class Standing",
+    "pct": 40
+   },
+   {
+    "key": "prelim",
+    "label": "Preliminary Examination",
+    "pct": 20
+   },
+   {
+    "key": "midterm",
+    "label": "Midterm Examination",
+    "pct": 20
+   },
+   {
+    "key": "final",
+    "label": "Final Examination",
+    "pct": 20
+   }
+  ],
+  "breakdown": [
+   {
+    "label": "Input",
+    "detail": "Attendance, Quizzes, Assignments",
+    "pct": 30
+   },
+   {
+    "label": "Process",
+    "detail": "Recitation, Class Participation",
+    "pct": 30
+   },
+   {
+    "label": "Outcomes",
+    "detail": "Activities",
+    "pct": 40
+   }
+  ]
+ },
+ "readings": {
+  "basic": [
+   {
+    "heading": "Books",
+    "items": [
+     "1. Tegarden, D. P., Samuel, B., Lukyanenko, R., Dennis, A., &amp; Wixom, B. H. (2025). <i>Systems analysis and design: An object-oriented approach with UML</i> (7th ed.). Wiley.",
+     "2. Tilley, S. (2025). <i>Systems analysis and design</i> (13th ed.). Cengage.",
+     "3. Kendall, K. E., &amp; Kendall, J. E. (2024). <i>Systems analysis and design</i> (11th ed.). Pearson.",
+     "4. Valacich, J. S., George, J. F., &amp; Hoffer, J. A. (2024). <i>Modern systems analysis and design</i> (10th ed.). Pearson.",
+     "5. Dennis, A., Wixom, B. H., &amp; Roth, R. M. (2021). <i>Systems analysis and design</i> (8th ed.). Wiley."
+    ]
+   }
+  ],
+  "extended": [
+   {
+    "heading": "Ebook",
+    "items": [
+     "1. Dechange, A. (2025). <i>Project management: From traditional project management to hybrid forms</i>. Springer.",
+     "2. Oguz, A. (2025). <i>Project management</i> (2nd ed.). MSL Academic Endeavors.",
+     "3. Madauss, B.-J. (2025). <i>Project management: A comprehensive description of theory and practice</i>. Springer.",
+     "4. Meredith, J. R., &amp; Shafer, S. M. (2024). <i>Project management in practice</i> (8th ed.). Wiley."
+    ]
+   },
+   {
+    "heading": "Wiley",
+    "items": [
+     "5. Larson, E. W., Gray, C. F., &amp; Sirisomboonsuk, P. (2024). <i>Project management: A socio-technical approach</i> (9th ed.). McGraw Hill.",
+     "6. Ulusoy, G., &amp; Hazır, (2021). <i>An introduction to project modeling and planning</i>. Springer.",
+     "7. Clegg, S. R., Skyttermoen, T., &amp; Vaagaasar, A. L. (2021). <i>Project management: A value creation approach</i>. SAGE Publications."
+    ]
+   }
+  ]
+ },
+ "source": {
+  "file": "OBTL-IS104-2627.docx",
+  "extracted": "2026-12-14"
+ }
+}

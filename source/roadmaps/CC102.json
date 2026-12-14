@@ -1,0 +1,507 @@
+{
+ "slug": "CC102",
+ "code": "CC102",
+ "title": "COMPUTER PROGRAMMING 1",
+ "units": "3",
+ "prereq": "NONE",
+ "term": "1st Semester, A.Y. 2026-2027",
+ "preparedBy": "MR. ROBIN M. ALMAREZ",
+ "description": "This course is designed to introduce students to basic problem-solving techniques, flowcharting, writing, debugging, and testing programs. It covers different tools and techniques available in developing computer program logic such as flowchart and pseudocode. Also, this course is designed to familiarize students with the fundamentals of problem-solving and program design using C Programming Language. This course covers the basic C Language syntax and language features, compilation, interpretation, execution, and program-user interaction,",
+ "pilo": [
+  "Apply knowledge of business processes, computing, mathematics, and social sciences appropriate to Information Systems.",
+  "Analyze a problem, identify and define the computing requirements with respect to organizational factors appropriate to its solution, and plan strategies for their solution.",
+  "Evaluate information systems in terms of general quality attributes and possible trade-offs presented within the given requirement",
+  "Deploy and use effective skills, tools, and techniques necessary for information systems",
+  "Use knowledge and understanding of enterprises in modeling and design on information systems"
+ ],
+ "cilo": [
+  "Design, implement, test, and debug a program, based on a given Specification, that uses each of the following programming components: Primitive Data Types; Basic Computation; Simple I/O; Conditional and Iterative Structures; Arrays",
+  "Assess and recommend revisions to another programmer’s code: (a)Regarding documentation and program style standards that contribute readability and maintainability of the software; (b)regarding the appropriateness of chosen conditional and iterative constructs given a programming task"
+ ],
+ "items": [
+  {
+   "type": "week",
+   "id": "w1",
+   "label": "1",
+   "start": 1,
+   "end": 1,
+   "ilo": "Demonstrate an understanding of the City College of Calapan’s Vision, Mission, Goals, and Objectives",
+   "topics": [
+    "Vision, Mission, Goals, and Objectives of the City College of Calapan"
+   ],
+   "tla": {
+    "f2f": [
+     "PowerPoint and Video presentation",
+     "(Computer Laboratory)"
+    ],
+    "sync": [
+     "Discussion and PowerPoint presentation",
+     "(Google Meet)"
+    ],
+    "async": [
+     "PowerPoint and Video presentation",
+     "(Google Classroom)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Essay",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w2",
+   "label": "2",
+   "start": 2,
+   "end": 2,
+   "ilo": "Define the basic terminologies of the Computer and Programming Languages",
+   "topics": [
+    "INTRODUCTION TO COMPUTER AND PROGRAMMING LANGUAGES",
+    "Computer Hardware and Software",
+    "Input/Output Devices"
+   ],
+   "tla": {
+    "f2f": [
+     "Face-to-face discussion and PowerPoint presentation",
+     "(Computer Laboratory)"
+    ],
+    "sync": [
+     "PowerPoint and Video presentation",
+     "(Google Meet)",
+     "Learning Activity",
+     "(Google Classroom)"
+    ],
+    "async": [
+     "Online Resources/PowerPoint Presentation",
+     "Learning Activity",
+     "(Google Classroom)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Summative Test",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w3-4",
+   "label": "3-4",
+   "start": 3,
+   "end": 4,
+   "ilo": "Analyze a given problem and design an appropriate algorithm and pseudocode to solve it.",
+   "topics": [
+    "ALGORITHM AND PSUEDOCODE",
+    "Computer Science",
+    "What is an Algorithm?",
+    "Importance of Algorithm",
+    "Properties of Algorithm"
+   ],
+   "tla": {
+    "f2f": [
+     "Face-to-face discussion and PowerPoint presentation",
+     "Demonstration to solve a certain problem using an algorithm",
+     "IPO Activity",
+     "(Computer Laboratory)"
+    ],
+    "sync": [
+     "PowerPoint and Video presentation",
+     "(Google Meet)",
+     "Algorithm and IPO Assignments",
+     "(Google Classroom)"
+    ],
+    "async": [
+     "PowerPoint and Video presentation",
+     "Algorithm and IPO Assignments",
+     "(Google Classroom)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Laboratory Exercise on Algorithm and Pseudocode",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w5-6",
+   "label": "5-6",
+   "start": 5,
+   "end": 6,
+   "ilo": "Construct an accurate flowchart for a given problem scenario and distinguish basic flowchart symbols from control structures.",
+   "topics": [
+    "FLOWCHARTING TECHNIQUE",
+    "What is a Flowchart?",
+    "Symbols in Flowchart",
+    "Notations used in Flowchart"
+   ],
+   "tla": {
+    "f2f": [
+     "Face-to-face discussion",
+     "Demonstration and implementation of flowchart symbols",
+     "Laboratory Exercises",
+     "(Computer Laboratory)"
+    ],
+    "sync": [
+     "Program Demonstration and Discussion",
+     "(via Google Meet)",
+     "Flowcharting Activities",
+     "(Google Classroom)"
+    ],
+    "async": [
+     "Online Resources/PowerPoint Presentation",
+     "Flowcharting Activities",
+     "(Google Classroom)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Laboratory Exercise on Flowcharting",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "exam",
+   "id": "prelim",
+   "name": "Preliminary Examination",
+   "mode": "Pen & Paper: Objective & Subjective Type"
+  },
+  {
+   "type": "week",
+   "id": "w7-8",
+   "label": "7-8",
+   "start": 7,
+   "end": 8,
+   "ilo": "Identify the features of the C programming language and the programming environment, and analyze common program errors",
+   "topics": [
+    "INTRODUCTION TO C PROGRAMMING",
+    "The C Programming Language",
+    "Programming Environment",
+    "Analyzing Errors"
+   ],
+   "tla": {
+    "f2f": [
+     "Face-to-face discussion",
+     "Program Demonstration",
+     "Programming Exercises",
+     "(Computer Laboratory)"
+    ],
+    "sync": [
+     "Program Demonstration and Discussion",
+     "(via Google Meet)",
+     "Quiz",
+     "(Google Forms)"
+    ],
+    "async": [
+     "Online Resources/PowerPoint Presentation",
+     "Learning Activity",
+     "(Google Classroom)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Summative Test",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w9-10",
+   "label": "9-10",
+   "start": 9,
+   "end": 10,
+   "ilo": "Develop a C program that correctly applies appropriate data types, variables, and input-output statements based on a given specification",
+   "topics": [
+    "FUNDAMENTALS OF DATA TYPES AND VARIABLES",
+    "Data types",
+    "Variables",
+    "Variable naming conventions",
+    "Input-output"
+   ],
+   "tla": {
+    "f2f": [
+     "Face-to-face discussion",
+     "Program Demonstration",
+     "Laboratory Exercises",
+     "(Computer Laboratory)"
+    ],
+    "sync": [
+     "Program Demonstration and Discussion",
+     "(via Google Meet)",
+     "Quiz",
+     "(Google Forms)"
+    ],
+    "async": [
+     "Online Resources/PowerPoint Presentation",
+     "Identification Activity",
+     "(Google Classroom)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Programming Laboratory Exercise on Data Types and Variables",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w11-12",
+   "label": "11-12",
+   "start": 11,
+   "end": 12,
+   "ilo": "Apply the different types of operators and the rules of operator precedence correctly in C programs",
+   "topics": [
+    "OPERATORS",
+    "Different types of operators and order precedence.",
+    "Rules of Operator Precedence"
+   ],
+   "tla": {
+    "f2f": [
+     "Face-to-face discussion",
+     "Program Demonstration",
+     "Programming Exercises",
+     "(Computer Laboratory)"
+    ],
+    "sync": [
+     "Program Demonstration and Discussion",
+     "(via Google Meet)",
+     "Quiz",
+     "(Google Forms)"
+    ],
+    "async": [
+     "Online Resources/PowerPoint Presentation",
+     "(Google Classroom)",
+     "Quiz",
+     "(Google Forms)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Programming Laboratory Exercise on Operators",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "exam",
+   "id": "midterm",
+   "name": "Midterm Examination",
+   "mode": "Performance-Based Test: Laboratory Examination"
+  },
+  {
+   "type": "week",
+   "id": "w13-14",
+   "label": "13-14",
+   "start": 13,
+   "end": 14,
+   "ilo": "Design, implement, test, and debug a C program that uses conditional statements to solve a given decision-based problem",
+   "topics": [
+    "CONDITIONAL STATEMENT",
+    "Importance and use of conditional statements",
+    "The if-then Statements",
+    "The Select Case Statement",
+    "Comparing Values",
+    "Multiple Alternatives",
+    "Nested Branches",
+    "Boolean Variables and Operators"
+   ],
+   "tla": {
+    "f2f": [
+     "Face-to-face discussion",
+     "Program Demonstration",
+     "Programming Exercises",
+     "(Computer Laboratory)"
+    ],
+    "sync": [
+     "Program Demonstration and Discussion",
+     "(via Google Meet)",
+     "Programming Exercises",
+     "(C Mobile App)"
+    ],
+    "async": [
+     "Online Resources/PowerPoint Presentation",
+     "(Google Classroom)",
+     "Programming Exercises",
+     "(C Mobile App)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Graded Programming Exercises Implementing conditional statement",
+     "mco": null
+    },
+    {
+     "text": "Programming Simulation",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w15-16",
+   "label": "15-16",
+   "start": 15,
+   "end": 16,
+   "ilo": "Design, implement, test, and debug a C program that uses looping statements to solve a given problem",
+   "topics": [
+    "LOOPING",
+    "Importance and use of looping statements",
+    "The While Loop",
+    "The For Loop",
+    "The Do While Loop",
+    "Nested Loops"
+   ],
+   "tla": {
+    "f2f": [
+     "Face-to-face discussion",
+     "Program Demonstration",
+     "Programming Exercises",
+     "(Computer Laboratory)"
+    ],
+    "sync": [
+     "Program Demonstration and Discussion",
+     "(via Google Meet)",
+     "Programming Exercises",
+     "(C Mobile App)"
+    ],
+    "async": [
+     "Online Resources/PowerPoint Presentation",
+     "(Google Classroom)",
+     "Programming Exercises",
+     "(C Mobile App)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Graded Programming Exercises Implementing different looping statement",
+     "mco": null
+    },
+    {
+     "text": "Programming Simulation",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w17-18",
+   "label": "17-18",
+   "start": 17,
+   "end": 18,
+   "ilo": "Design, implement, test, and debug a C program that uses one-dimensional arrays to solve a given problem",
+   "topics": [
+    "ARRAYS",
+    "Importance and use of arrays in programming",
+    "Declaring and initializing arrays",
+    "Array traversal using loops",
+    "Searching for elements in an array",
+    "Sorting elements in an array"
+   ],
+   "tla": {
+    "f2f": [
+     "Face-to-face discussion",
+     "Program Demonstration",
+     "Programming Exercises",
+     "(Computer Laboratory)"
+    ],
+    "sync": [
+     "Program Demonstration and Discussion",
+     "(via Google Meet)",
+     "Programming Exercises",
+     "(C Mobile App)"
+    ],
+    "async": [
+     "Online Resources/PowerPoint Presentation",
+     "(Google Classroom)",
+     "Programming Exercises",
+     "(C Mobile App)"
+    ]
+   },
+   "at": [
+    {
+     "text": "Graded Programming Exercises Implementing array operations",
+     "mco": null
+    },
+    {
+     "text": "Programming Simulation",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "exam",
+   "id": "final",
+   "name": "Final Examination",
+   "mode": "Performance-Based Test: Case Study & Presentation"
+  }
+ ],
+ "grading": {
+  "components": [
+   {
+    "key": "standing",
+    "label": "Class Standing",
+    "pct": 40
+   },
+   {
+    "key": "prelim",
+    "label": "Preliminary Examination",
+    "pct": 20
+   },
+   {
+    "key": "midterm",
+    "label": "Midterm Examination",
+    "pct": 20
+   },
+   {
+    "key": "final",
+    "label": "Final Examination",
+    "pct": 20
+   }
+  ],
+  "breakdown": []
+ },
+ "readings": {
+  "basic": [
+   {
+    "heading": "Books",
+    "items": [
+     "Ivor, Horton. (2013). Beginning C, 5th Edition.",
+     "Savitch, Walter. (2012). <i>Problem Solving with C. The Object of Programming. </i>Boston: Addison – Wesley.",
+     "O’ Leary, Timothy J. (2014). <i>Computing Essentials 2014. </i>New York: McGraw Hill.",
+     "Pepito CopernicusP. (2005). Introduction to Visual c++. Mandaluyong Philippines. National BookStore.",
+     "Brian R. Williams et.al. (2011). Using Information Technology: a practical introduction to computer communication. New York. McGrawHill",
+     "Pepito CopernicusP. (2009). Introduction to Visual c++ 2008. Mandaluyong Philippines. National BookStore."
+    ]
+   },
+   {
+    "heading": "Kenneth a Lambert et.al. (209). Fundamentals of C++and Data Structures: Advanced Course 2nd Edition. Canda. Cengage Learning",
+    "items": []
+   },
+   {
+    "heading": "Websites",
+    "items": [
+     "C Tutorial. (n.d.). Retrieved August 11, 2024, from https://www.w3schools.com/c/index.php",
+     "Learn C Programming Language Tutorial - javatpoint. (n.d.). Retrieved August 11, 2024, from https://www.javatpoint.com/c-programming-language-tutorial",
+     "C Programming Language Tutorial - GeeksforGeeks. (n.d.). Retrieved August 11, 2024, from https://www.geeksforgeeks.org/c-programming-language/"
+    ]
+   }
+  ],
+  "extended": [
+   {
+    "heading": "To be provided",
+    "items": []
+   }
+  ]
+ },
+ "source": {
+  "file": "OBTL-CC102-2627.docx",
+  "extracted": "2026-12-14"
+ }
+}

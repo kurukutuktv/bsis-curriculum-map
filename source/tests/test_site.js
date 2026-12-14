@@ -18,8 +18,8 @@ async function pinnedTopRight(pg, barSel){ const s=await box(pg,'.seg.theme'), r
   // ---------- MAP
   await p.goto(base+'index.html');
   ok(await p.locator('#tbody tr').count()===21, 'map: 21 rows');
-  ok(await p.locator('a.iconbtn.rm').count()===1, 'map: exactly one Roadmap button (CC106 is in the CMO map; IS Elec_1 is not)');
-  ok(await p.locator('#rmcards .rmcard').count()===2, 'map: 2 roadmap cards');
+  ok(await p.locator('a.iconbtn.rm').count()===10, 'map: 10 Roadmap buttons (one per roadmap whose course is in the CMO map; electives get none)');
+  ok(await p.locator('#rmcards .rmcard').count()===18, 'map: 18 roadmap cards');
   ok((await p.locator('#rmcards').innerText()).includes('elective'), 'map: HCI card labelled elective');
   await p.evaluate(()=>window.scrollTo(0,1500));
   ok(await pinnedTopRight(p,'.bar .row') && !(await overlaps(p,'.seg.theme','#fmtCode')) && !(await overlaps(p,'.seg.theme','#q')), 'map: theme switch stays top right after scrolling, bar controls not covered');
@@ -28,7 +28,7 @@ async function pinnedTopRight(pg, barSel){ const s=await box(pg,'.seg.theme'), r
   const rows = await p.locator('#tbody tr').allInnerTexts();
   ok(rows.length===1 && rows[0].includes('CC106') && rows[0].includes('Roadmap'), 'map: roadmap-topic search finds CC106 with Roadmap snippet: '+rows.map(r=>r.replace(/\s+/g,' ').slice(0,120)).join('|'));
   await p.fill('#q','');
-  await p.click('#onlyRm'); ok(await p.locator('#tbody tr').count()===1, 'map: With roadmap filter');
+  await p.click('#onlyRm'); ok(await p.locator('#tbody tr').count()===10, 'map: With roadmap filter');
   await p.click('#onlyRm');
   await p.click('th.p button[data-p="2"]'); const n3 = await p.locator('#tbody tr').count(); ok(n3>0 && n3<21, 'map: IS03 filter -> '+n3);
   await p.click('#unfilter');
@@ -106,7 +106,7 @@ async function pinnedTopRight(pg, barSel){ const s=await box(pg,'.seg.theme'), r
   ok(await p.locator('.row').count()===15, 'hci: 15 rows');
   ok(await p.locator('.pchip').count()===0 && (await p.locator('.tag-note').count())===1, 'hci: elective tag, no pilo chips');
   // hub + bad slug
-  await p.goto(base+'roadmap.html'); ok(await p.locator('#rmcards .rmcard').count()===2, 'hub: 2 cards');
+  await p.goto(base+'roadmap.html'); ok(await p.locator('#rmcards .rmcard').count()===18, 'hub: 18 cards');
   await p.goto(base+'roadmap.html?c=../../x'); ok((await p.locator('#msg').innerText()).includes('No roadmap'), 'bad slug handled');
 
   // mobile

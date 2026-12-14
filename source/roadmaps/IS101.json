@@ -1,0 +1,463 @@
+{
+ "slug": "IS101",
+ "code": "IS101",
+ "title": "FUNDAMENTALS OF INFORMATION SYSTEMS",
+ "units": "3",
+ "prereq": "None",
+ "term": "2026-2027, Second Semester",
+ "preparedBy": "MS. JAMELYN MANONGSONG",
+ "description": "Information Systems are an integral part of all company activities and careers. This course provides students with an understanding of the fundamental principles of information systems and their application in a business environment. It will focus on the key elements of information systems, including people, software, hardware, data and communication technologies, and how they can be integrated and managed to create competitive advantage. Students will understand how information is used in organizations and how information technology helps improved quality, speed and flexibility.",
+ "pilo": [
+  "1. Apply knowledge of business processes, computing, mathematics and social sciences appropriate to Information Systems.",
+  "2. Analyze a problem, identify and define the computing requirements with respect to organizational factors appropriate to its solution and plan strategies",
+  "for their solutions.",
+  "3. Evaluate information systems in terms of general quality attributes and possible trade-offs presented within the given requirement.",
+  "4. Deploy and use effective skills, tools and techniques necessary for information systems practice."
+ ],
+ "cilo": [
+  "1. Explain the fundamental concepts, components, scope, purpose, and value of information systems in supporting organizational operations and business",
+  "processes.",
+  "2. Apply basic computing concepts and information systems principles in understanding organizational processes and addressing simple business-related",
+  "problems.",
+  "3. Analyze how information systems support organizational functions, business processes, decision-making, and interactions with consumers through the",
+  "Internet.",
+  "4. Compare and evaluate major information system technologies and applications in terms of their functions, benefits, limitations, and contributions to",
+  "enterprise development and digital transformation.",
+  "5. Select and use appropriate information systems tools and technologies to perform basic tasks related to information processing, communication, and",
+  "organizational activities."
+ ],
+ "items": [
+  {
+   "type": "week",
+   "id": "w1",
+   "label": "1",
+   "start": 1,
+   "end": 1,
+   "ilo": "Justify if the activities of the school are aligned to the VMGOs of the school",
+   "topics": [
+    "Vision, Mission, Goals, and Objectives of the City College of Calapan"
+   ],
+   "tla": {
+    "f2f": [
+     "Lectures with slides and visuals"
+    ],
+    "sync": [
+     "Lectures with slides and visuals. (via G-Meet)"
+    ],
+    "async": [
+     "Lectures/PowerPoint Presentation"
+    ]
+   },
+   "at": [
+    {
+     "text": "Individual Assessment: Identifying ones VMGO",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w2",
+   "label": "2",
+   "start": 2,
+   "end": 2,
+   "ilo": "Explain the course policies and demonstrate proper netiquette while describing the basic concepts, components, and importance of Information Systems.",
+   "topics": [
+    "Course Policy and Review of Netiquette",
+    "Introduction to Information System"
+   ],
+   "tla": {
+    "f2f": [
+     "Discussion of course policies, review of netiquette, and introduction to Information Systems through lectures and visual presentations."
+    ],
+    "sync": [
+     "Online lecture and interactive discussion of course policies, netiquette, and fundamental concepts of Information Systems via Google Meet."
+    ],
+    "async": [
+     "Reading of learning materials on course policies, netiquette, and the introduction to Information Systems."
+    ]
+   },
+   "at": [
+    {
+     "text": "Netiquette or Not?",
+     "mco": null
+    },
+    {
+     "text": "Quiz",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w3-4",
+   "label": "3-4",
+   "start": 3,
+   "end": 4,
+   "ilo": "Identify the roles of Information Systems in organizations and differentiate typical IS job titles based on their functions and responsibilities.",
+   "topics": [
+    "Information Systems in Organization",
+    "Typical IS Titles and Functions"
+   ],
+   "tla": {
+    "f2f": [
+     "Lecture and discussion on Information Systems in Organizations and Typical IS Titles and Functions using slides and visual presentations."
+    ],
+    "sync": [
+     "Online discussion and presentation of examples of IS professionals, their job titles, and their functions in organizations via Google Meet."
+    ],
+    "async": [
+     "Reading of learning materials on the roles of Information Systems in organizations and the different IS job titles, functions, and responsibilities."
+    ]
+   },
+   "at": [
+    {
+     "text": "Who's Who in IT?",
+     "mco": null
+    },
+    {
+     "text": "Matching Type",
+     "mco": null
+    },
+    {
+     "text": "Quiz",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w5-6",
+   "label": "5-6",
+   "start": 5,
+   "end": 6,
+   "ilo": "Classify computer hardware and software according to their types, functions, and roles in an Information System.",
+   "topics": [
+    "Hardware and Software"
+   ],
+   "tla": {
+    "f2f": [
+     "Lecture and discussion on Hardware and Software, including their types, functions, and examples, using slides and visual presentations."
+    ],
+    "sync": [
+     "Online discussion and identification of hardware and software components and their applications in Information Systems via Google Meet."
+    ],
+    "async": [
+     "Reading of learning materials on computer hardware components, software types, and their functions."
+    ]
+   },
+   "at": [
+    {
+     "text": "Tech Detective",
+     "mco": null
+    },
+    {
+     "text": "Quiz",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "exam",
+   "id": "prelim",
+   "name": "Preliminary Examination",
+   "mode": "Pen & Paper: Objective & Subjective Type"
+  },
+  {
+   "type": "week",
+   "id": "w7-8",
+   "label": "7-8",
+   "start": 7,
+   "end": 8,
+   "ilo": "Describe the functions of database systems and data centers, and discuss the role of Business Intelligence in supporting organizational decision-making.",
+   "topics": [
+    "Database Systems, Data Centers and",
+    "Business Intelligence"
+   ],
+   "tla": {
+    "f2f": [
+     "Lecture and discussion on Database Systems, Data Centers, and Business Intelligence, including their functions, applications, and importance in organizations."
+    ],
+    "sync": [
+     "Online discussion of how organizations use databases, data centers, and business intelligence for data management and decision-making via Google Meet."
+    ],
+    "async": [
+     "Reading of learning materials and viewing instructional videos about database systems, data centers, and business intelligence tools."
+    ]
+   },
+   "at": [
+    {
+     "text": "Data Detective Challenge",
+     "mco": null
+    },
+    {
+     "text": "Essay",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w9",
+   "label": "9",
+   "start": 9,
+   "end": 9,
+   "ilo": "Describe the functions of Decision Support Systems and illustrate how Information Systems support managerial decision-making and problem-solving.",
+   "topics": [
+    "Information Systems and Decision Support Systems"
+   ],
+   "tla": {
+    "f2f": [
+     "Lecture and discussion on Information Systems and Decision Support Systems, including their functions, components, and applications in organizational decision-making."
+    ],
+    "sync": [
+     "Online discussion and presentation of examples of Decision Support Systems used in organizations via Google Meet."
+    ],
+    "async": [
+     "Reading of learning materials and viewing instructional videos about DSS and its role in supporting business decisions."
+    ]
+   },
+   "at": [
+    {
+     "text": "What Would You Decide?",
+     "mco": null
+    },
+    {
+     "text": "Essay",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w10-11",
+   "label": "10-11",
+   "start": 10,
+   "end": 11,
+   "ilo": "Differentiate various types of computer networks and cloud computing services, and illustrate their applications in organizations.",
+   "topics": [
+    "Network and Cloud Computing"
+   ],
+   "tla": {
+    "f2f": [
+     "Lecture and discussion on Network and Cloud Computing, including network types, components, cloud service models, and deployment models."
+    ],
+    "sync": [
+     "Online discussion and presentation of examples of network infrastructure and cloud computing applications used in organizations via Google Meet."
+    ],
+    "async": [
+     "Reading of learning materials and viewing instructional videos about computer networks and cloud computing."
+    ]
+   },
+   "at": [
+    {
+     "text": "Cloud or Crowd?",
+     "mco": null
+    },
+    {
+     "text": "Quiz",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w12",
+   "label": "12",
+   "start": 12,
+   "end": 12,
+   "ilo": "Recognize common types of cybercrime and recommend appropriate information system security measures to protect data and digital resources.",
+   "topics": [
+    "Cybercrime and Information System Security"
+   ],
+   "tla": {
+    "f2f": [
+     "Lecture and discussion on Cybercrime and Information System Security, including common cyber threats, cybercrime types, security risks, and preventive measures."
+    ],
+    "sync": [
+     "Online discussion and analysis of cybercrime examples and appropriate information system security measures via Google Meet."
+    ],
+    "async": [
+     "Reading of learning materials and viewing instructional videos on cybercrime, information security threats, and security practices."
+    ]
+   },
+   "at": [
+    {
+     "text": "Scam or Legit?",
+     "mco": null
+    },
+    {
+     "text": "Case Study",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "exam",
+   "id": "midterm",
+   "name": "Midterm Examination",
+   "mode": "Pen & Paper: Objective & Subjective Type"
+  },
+  {
+   "type": "week",
+   "id": "w13-14",
+   "label": "13-14",
+   "start": 13,
+   "end": 14,
+   "ilo": "Analyze ethical, legal, and social issues related to the use of Information Systems and evaluate responsible practices in using information technology.",
+   "topics": [
+    "Ethical, Legal, and Social Issues of",
+    "Information Systems"
+   ],
+   "tla": {
+    "f2f": [
+     "Lecture and discussion on Ethical, Legal, and Social Issues of Information Systems, including privacy, intellectual property, data protection, and responsible technology use."
+    ],
+    "sync": [
+     "Online discussion and analysis of ethical dilemmas and legal issues involving Information Systems via Google Meet."
+    ],
+    "async": [
+     "Reading of learning materials on ethical principles, legal regulations, and social responsibilities in Information Systems."
+    ]
+   },
+   "at": [
+    {
+     "text": "The IS Courtroom",
+     "mco": null
+    },
+    {
+     "text": "Reflection Paper",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w15-16",
+   "label": "15-16",
+   "start": 15,
+   "end": 16,
+   "ilo": "Compare different types of electronic commerce and demonstrate how Transaction Processing Systems support business operations and transactions.",
+   "topics": [
+    "Electronic Commerce and Transaction Processing Systems"
+   ],
+   "tla": {
+    "f2f": [
+     "Lecture and discussion on Electronic Commerce and Transaction Processing Systems, including e-commerce models, online transactions, and TPS functions and applications."
+    ],
+    "sync": [
+     "Online discussion and demonstration of examples of e-commerce platforms and transaction processing systems used in businesses via Google Meet."
+    ],
+    "async": [
+     "Reading of learning materials and viewing instructional videos on electronic commerce models and transaction processing systems."
+    ]
+   },
+   "at": [
+    {
+     "text": "Build Your Online Store: Students create a simple mock online store using Canva or slides and illustrate how a transaction is processed from ordering to payment confirmation.",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "week",
+   "id": "w17-18",
+   "label": "17-18",
+   "start": 17,
+   "end": 18,
+   "ilo": "Examine emerging technologies, particularly Artificial Intelligence, and assess their potential applications, benefits, and challenges in organizations.",
+   "topics": [
+    "Artificial Intelligence and Emerging Technologies in Information Systems"
+   ],
+   "tla": {
+    "f2f": [
+     "Lecture and discussion on Artificial Intelligence and Emerging Technologies in Information Systems, including automation, AI tools, Internet of Things (IoT), and their applications in organizations."
+    ],
+    "sync": [
+     "Online discussion and exploration of AI tools and emerging technologies and their practical applications in organizations via Google Meet."
+    ],
+    "async": [
+     "Reading of learning materials and viewing instructional videos about AI and emerging technologies and their impact on businesses."
+    ]
+   },
+   "at": [
+    {
+     "text": "AI in Action",
+     "mco": null
+    },
+    {
+     "text": "AI Proposal",
+     "mco": null
+    }
+   ]
+  },
+  {
+   "type": "exam",
+   "id": "final",
+   "name": "Final Examination",
+   "mode": "Output-based: Information System Proposal and Presentation"
+  }
+ ],
+ "grading": {
+  "components": [
+   {
+    "key": "standing",
+    "label": "Class Standing",
+    "pct": 40
+   },
+   {
+    "key": "prelim",
+    "label": "Preliminary Examination",
+    "pct": 20
+   },
+   {
+    "key": "midterm",
+    "label": "Midterm Examination",
+    "pct": 20
+   },
+   {
+    "key": "final",
+    "label": "Final Examination",
+    "pct": 20
+   }
+  ],
+  "breakdown": []
+ },
+ "readings": {
+  "basic": [
+   {
+    "heading": "Ebook",
+    "items": [
+     "<i>Bourgeois, Smith, Wang, Mortati. </i>(2019) Information Systems for Business and Beyond."
+    ]
+   },
+   {
+    "heading": "Books",
+    "items": [
+     "<i>Besuena J. S., Pomperada J. R</i>. (2023). Introduction to Information Technology &amp; Computer Fundamentals 2nd Edition. Unlimited Books Library Services &amp; Publishing Inc.",
+     "<i>Mark Dye, Rick McDonald, Antoon Ruffi. </i>(2008). Network Fundamentals.",
+     "<i>Ralph, S. Goerge R. </i>(2001) Fundamentals of Information Systems.",
+     "<i>Revano, T. F. </i>(2019). Information Systems Fundamentals. Mindshapers Co., Inc."
+    ]
+   }
+  ],
+  "extended": [
+   {
+    "heading": "http://www.byte-notes.com/advantages-and-disadvantages-computers",
+    "items": []
+   },
+   {
+    "heading": "http://ecomputernotes.com/fundamental/introduction-to-computer/advantages-and-disadvantages-computers",
+    "items": []
+   },
+   {
+    "heading": "http://www.w3computing.com/systemsanalysis/roles-systems-analyst",
+    "items": []
+   }
+  ]
+ },
+ "source": {
+  "file": "OBTL-IS101.docx",
+  "extracted": "2026-12-14"
+ }
+}
